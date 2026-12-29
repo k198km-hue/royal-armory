@@ -1,18 +1,23 @@
 <!doctype html>
-<html lang="ko">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Royal Armory — 조선의 名劍 · 한복 쇼케이스 | IVY STUDIO</title>
-<meta name="description" content="조선의 名劍 4종(사인검·대장군 환도·별운검·군도)과 검집 노리개, Modern Hanbok Royal Fusion 한복 모델 4인을 360° 회전·강화·검기 모션으로 감상하는 인터랙티브 쇼케이스.">
+<title>Royal Armory — Joseon Royal Swords &amp; Modern Hanbok Models | Ivy Studio</title>
+<meta name="description" content="Joseon royal swords &amp; modern hanbok game assets — spin them 360°, upgrade to +10, equip scabbard norigae, and try on floor-length royal hanbok outfits live on stage. Instant download on itch.io.">
 <meta name="theme-color" content="#050b1c">
-<meta name="author" content="김남진 (Kim Nam Jin) · Ivy Studio">
+<meta name="author" content="Kim Nam Jin (김남진) · Ivy Studio">
 <meta name="copyright" content="© 2026 Kim Nam Jin (Ivy Studio). All rights reserved.">
 <meta name="ownership" content="SHA256_MANIFEST.json">
-<meta property="og:title" content="Royal Armory — 조선의 名劍 · 한복 쇼케이스">
-<meta property="og:description" content="+10 강화와 검집 노리개로 빚어지는 조선 명검 4종 · 360° 회전 쇼케이스">
+<meta property="og:title" content="Royal Armory — Joseon Royal Swords &amp; Modern Hanbok Models">
+<meta property="og:description" content="360° showcase · +10 sword upgrades · scabbard norigae · long-skirt royal hanbok outfits — $7.99 game asset packs on itch.io">
 <meta property="og:type" content="website">
 <meta property="og:image" content="https://k198km-hue.github.io/royal-armory/assets/og-cover.png">
+<meta property="og:url" content="https://k198km-hue.github.io/royal-armory/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Royal Armory — Joseon Royal Swords &amp; Modern Hanbok Models">
+<meta name="twitter:description" content="360° showcase · +10 sword upgrades · scabbard norigae · long-skirt royal hanbok outfits — $7.99 game asset packs.">
+<meta name="twitter:image" content="https://k198km-hue.github.io/royal-armory/assets/og-cover.png">
 <link rel="ownership-manifest" href="SHA256_MANIFEST.json">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23081431'/%3E%3Cpath d='M32 6 L36 14 L34 40 L38 40 L38 46 L34 46 L34 52 L30 52 L30 46 L26 46 L26 40 L30 40 L28 14 Z' fill='%23e8cd8a'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -25,42 +30,47 @@
 <img class="page-seal" src="assets/brand/knj_seal_256.webp" alt="" aria-hidden="true">
 
 <header class="topbar">
-  <a class="brand" href="#swords" id="brandHome" aria-label="Royal Armory 홈">
-    <img class="brand-seal" src="assets/brand/knj_seal_256.webp" alt="김남진 금박 인장" width="28" height="28">
+  <a class="brand" href="#swords" id="brandHome" aria-label="Royal Armory home">
+    <img class="brand-seal" src="assets/brand/knj_seal_256.webp" alt="Kim Nam Jin gold seal" width="28" height="28">
     <span class="brand-text">
       <span class="brand-en">ROYAL ARMORY</span>
-      <span class="brand-kr">조선의 名劍 · 王室의 寶劍</span>
+      <span class="brand-kr" data-i18n="brandTag">Joseon Swords · Royal Hanbok</span>
     </span>
   </a>
-  <nav class="tabs" role="tablist" aria-label="쇼케이스 분류">
+  <nav class="tabs" role="tablist" aria-label="Showcase sections">
     <button class="tab is-active" role="tab" id="tab-swords" aria-selected="true" aria-controls="view-swords" data-tab="swords">
-      <span class="tab-kr">조선의 검</span><span class="tab-en">ROYAL SWORDS</span>
+      <span class="tab-kr" data-i18n="tabSwords">Royal Swords</span><span class="tab-en" data-i18n="tabSwordsSub">JOSEON BLADES</span>
     </button>
     <button class="tab" role="tab" id="tab-hanbok" aria-selected="false" aria-controls="view-hanbok" data-tab="hanbok" tabindex="-1">
-      <span class="tab-kr">한복 모델</span><span class="tab-en">HANBOK MODELS</span>
+      <span class="tab-kr" data-i18n="tabHanbok">Hanbok Models</span><span class="tab-en" data-i18n="tabHanbokSub">ROYAL FUSION</span>
     </button>
   </nav>
   <div class="top-actions">
-    <button id="soundToggle" class="sound-btn" type="button" aria-pressed="true" title="효과음 켜기/끄기">
+    <div class="lang-switch" id="langSwitch" role="group" aria-label="Language">
+      <button type="button" data-lang="en" class="is-active" aria-pressed="true">EN</button>
+      <button type="button" data-lang="ko" aria-pressed="false">KO</button>
+    </div>
+    <button id="soundToggle" class="sound-btn" type="button" aria-pressed="true" title="Sound on / off">
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path class="wave" d="M16 8.5c1.2 1 1.2 6 0 7M18.5 6c2.4 2.2 2.4 9.8 0 12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
       <span id="soundLabel">SOUND ON</span>
     </button>
+    <a id="topBuy" class="top-buy" href="https://ivystudio.itch.io/joseon-royal-armory-swords-norigae-vol-1" target="_blank" rel="noopener">Buy Swords · $7.99</a>
   </div>
 </header>
 
 <main id="main">
-  <!-- ═══════════════ 조선의 검 ═══════════════ -->
+  <!-- ═══════════════ Royal Swords ═══════════════ -->
   <section id="view-swords" class="view is-active" role="tabpanel" aria-labelledby="tab-swords">
     <div class="view-head">
-      <p class="eyebrow">VOL. II — JOSEON ROYAL ARMORY</p>
-      <h1>조선의 <em>名劍</em> <span class="h1-en">Royal Armory</span></h1>
-      <p class="lede">카드를 누르면 <b>360° 회전</b>. <b>+10 강화</b>와 <b>검집 노리개</b>로 능력치를 올리고 <b>[휘두르기]</b>로 검기를 폭발시켜 보세요.</p>
+      <p class="eyebrow" data-i18n="swordEyebrow">VOL. II — JOSEON ROYAL ARMORY</p>
+      <h1><span data-i18n-html="swordH1">The Royal <em>Swords</em></span> <span class="h1-en" data-i18n="swordH1Sub">조선의 名劍</span></h1>
+      <p class="lede" data-i18n-html="swordLede">Tap any sword to <b>spin it 360°</b>. Upgrade to <b>+10</b>, equip a <b>scabbard norigae</b>, then hit <b>Slash</b> to unleash a blade-energy burst.</p>
     </div>
 
     <div class="armory">
-      <aside class="roster" id="swordRoster" aria-label="조선의 검 4종"></aside>
+      <aside class="roster" id="swordRoster" aria-label="Four royal swords"></aside>
 
-      <section class="stage-wrap" aria-label="조선의 검 쇼케이스 무대">
+      <section class="stage-wrap" aria-label="Royal sword showcase stage">
         <div class="stage" id="swordStage">
           <div class="stage-frame" id="swordFrame">
             <div class="frame-hair" aria-hidden="true"></div>
@@ -70,13 +80,13 @@
 
             <div class="stage-badge grade-badge" id="stageGrade">ROYAL</div>
             <div class="stage-badge level-badge" id="stageLevel">+0</div>
-            <div class="stage-tier-pill" id="stageTier">검기 · 청광</div>
+            <div class="stage-tier-pill" id="stageTier">AURA · Azure Aura</div>
             <img class="stage-seal" src="assets/brand/knj_seal_256.webp" alt="" aria-hidden="true" data-seal="knj">
 
             <div class="turntable" id="swordTurntable">
               <div class="sword-3d" id="sword3d">
                 <div class="sword-swing" id="swordSwing">
-                  <img id="swordImg" class="sword-img" src="assets/swords/png/sain_geom.png" alt="사인검" draggable="false">
+                  <img id="swordImg" class="sword-img" src="assets/swords/png/sain_geom.png" alt="Royal Sain-geom" draggable="false">
                   <div class="norigae-mount" id="norigaeMount" aria-hidden="true">
                     <span class="n-cord"></span>
                     <span class="n-ring"></span>
@@ -93,7 +103,7 @@
 
             <div class="power-popup" id="powerPopup" role="status" aria-live="polite">
               <div class="pp-tier" id="ppTier"></div>
-              <div class="pp-label">일격 파워</div>
+              <div class="pp-label" data-i18n="ppLabel">STRIKE POWER</div>
               <div class="pp-value" id="ppValue">0</div>
               <div class="pp-detail" id="ppDetail"></div>
               <div class="pp-bonus" id="ppBonus"></div>
@@ -101,79 +111,87 @@
 
             <div class="drag-hint" id="dragHint" aria-hidden="true">
               <svg viewBox="0 0 24 24"><path d="M8 12h8M8 12l3-3M8 12l3 3M16 12l-3-3M16 12l-3 3" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-              드래그하여 회전
+              <span data-i18n="dragHint">Drag to rotate</span>
             </div>
           </div>
         </div>
         <div class="stage-actions">
           <button id="slashBtn" class="btn-primary" type="button">
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 3.5 L20.5 9.5 M20.5 3.5 L14.5 9.5 M4 20 L13 11 M4 20l-1-4 10-9 3 3-9 10z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            <span class="bp-kr">휘두르기</span><span class="bp-en">검기 발동</span>
+            <span class="bp-kr" data-i18n="slashMain">Slash</span><span class="bp-en" data-i18n="slashSub">BLADE BURST</span>
           </button>
-          <button id="spinBtn" class="btn-ghost" type="button">⟳ 360° 회전</button>
+          <button id="spinBtn" class="btn-ghost" type="button" data-i18n="spinBtn">⟳ 360° Spin</button>
         </div>
       </section>
 
-      <aside class="detail" id="swordDetail" aria-label="검 상세 정보">
+      <aside class="detail" id="swordDetail" aria-label="Sword details">
         <div class="detail-head">
           <div class="detail-topline">
-            <span class="grade-chip" id="dGrade">ROYAL</span>
-            <span class="detail-title-tag" id="dTitle">왕검 · 王劍</span>
+            <span class="grade-chip" id="dGrade">ROYAL · 로열</span>
+            <span class="detail-title-tag" id="dTitle">KING'S BLADE · 王劍</span>
           </div>
-          <h2 id="dName">사인검</h2>
-          <p class="d-sub"><span id="dHanja">四寅劍</span> · <span id="dNameEn">Royal Sain-geom</span></p>
+          <h2 id="dName">Royal Sain-geom</h2>
+          <p class="d-sub"><span id="dHanja">四寅劍</span> · <span id="dNameEn">사인검</span></p>
           <p class="d-lore" id="dLore"></p>
         </div>
 
-        <section class="panel upgrade-block" aria-label="강화">
+        <section class="panel upgrade-block" aria-label="Upgrade">
           <div class="block-head">
-            <h3>강화 <span class="h3-sub">UPGRADE</span></h3>
+            <h3><span data-i18n="upgradeTitle">Upgrade</span> <span class="h3-sub" data-i18n="upgradeSub">ENHANCE</span></h3>
             <span class="lv-read"><b id="dLevel">+0</b> / +10</span>
           </div>
           <div class="pips" id="dPips" aria-hidden="true"></div>
           <div class="upgrade-btns">
-            <button id="upBtn" class="btn-gold" type="button">✦ +1 강화</button>
-            <button id="upMaxBtn" class="btn-mini" type="button">+10 완강</button>
-            <button id="upResetBtn" class="btn-mini" type="button">초기화</button>
+            <button id="upBtn" class="btn-gold" type="button" data-i18n="upBtn">✦ +1 Upgrade</button>
+            <button id="upMaxBtn" class="btn-mini" type="button" data-i18n="upMaxBtn">+10 Max</button>
+            <button id="upResetBtn" class="btn-mini" type="button" data-i18n="upResetBtn">Reset</button>
           </div>
         </section>
 
-        <section class="panel norigae-block" aria-label="검집 노리개">
+        <section class="panel norigae-block" aria-label="Scabbard norigae">
           <div class="block-head">
-            <h3>검집 노리개 <span class="h3-sub">SCABBARD NORIGAE</span></h3>
-            <span class="equipped-name" id="dNorName">장착 안 함</span>
+            <h3><span data-i18n="norTitle">Scabbard Norigae</span> <span class="h3-sub" data-i18n="norSub">SCABBARD CHARM</span></h3>
+            <span class="equipped-name" id="dNorName">None</span>
           </div>
-          <div class="norigae-grid" id="norigaeGrid" role="radiogroup" aria-label="검집 노리개 선택"></div>
+          <div class="norigae-grid" id="norigaeGrid" role="radiogroup" aria-label="Choose scabbard norigae"></div>
           <p class="nor-detail" id="norDetail"></p>
         </section>
 
-        <section class="panel stats-block" aria-label="능력치">
+        <section class="panel stats-block" aria-label="Stats">
           <div class="block-head">
-            <h3>능력치 <span class="h3-sub">STATS</span></h3>
-            <span class="legend"><i class="lg lg-base"></i>기본<i class="lg lg-up"></i>강화<i class="lg lg-nor"></i>노리개</span>
+            <h3><span data-i18n="statsTitle">Stats</span> <span class="h3-sub" data-i18n="statsSub">STATS</span></h3>
+            <span class="legend"><i class="lg lg-base"></i><span data-i18n="legendBase">Base</span><i class="lg lg-up"></i><span data-i18n="legendUp">Upgrade</span><i class="lg lg-nor"></i><span data-i18n="legendNor">Norigae</span></span>
           </div>
           <ul class="stat-list" id="dStats"></ul>
           <div class="power-box">
-            <div class="pb-main"><span class="pb-label">일격 파워</span><b id="dPower">0</b></div>
+            <div class="pb-main"><span class="pb-label" data-i18n="powerLabel">Strike Power</span><b id="dPower">0</b></div>
             <div class="pb-sub" id="dPowerSub">—</div>
           </div>
         </section>
+
+        <a id="swordBuy" class="btn-itch" href="https://ivystudio.itch.io/joseon-royal-armory-swords-norigae-vol-1" target="_blank" rel="noopener">
+          <span class="itch-mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M3 6.5C3 5.1 4.1 4 5.5 4h13C19.9 4 21 5.1 21 6.5v11c0 1.4-1.1 2.5-2.5 2.5h-13C4.1 20 3 18.9 3 17.5v-11z" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M8 15.5V9l2.6 3.2L13.2 9v6.5M15.5 9v3.2c0 1.4 2.5 1.4 2.5 0V9" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+          </span>
+          <span class="itch-text"><b data-i18n="swordBuyTitle">Get the Sword Pack — $7.99</b><small data-i18n="swordBuySub">Joseon Royal Armory — Swords &amp; Norigae Vol.1 · instant download ↗</small></span>
+        </a>
+        <a class="btn-ink" id="swordSampler" href="https://ivystudio.itch.io/joseon-royal-armory-free-sampler" target="_blank" rel="noopener" data-i18n="samplerSwords">Try the free sampler first ↗</a>
       </aside>
     </div>
   </section>
 
-  <!-- ═══════════════ 한복 모델 ═══════════════ -->
+  <!-- ═══════════════ Hanbok Models ═══════════════ -->
   <section id="view-hanbok" class="view" role="tabpanel" aria-labelledby="tab-hanbok" hidden>
     <div class="view-head">
-      <p class="eyebrow">VOL. I — MODERN HANBOK · ROYAL FUSION</p>
-      <h1>한복 모델 <em>4인</em> <span class="h1-en">Hanbok Models</span></h1>
-      <p class="lede">카드를 누르면 <b>360° 회전</b>과 <b>클로즈업</b>, 그리고 <b>매혹적인 미소</b> · <b>꽃미남 미소</b>로 변합니다. 파티클이 꽃피고 능력치가 펼쳐집니다.</p>
+      <p class="eyebrow" data-i18n="hanbokEyebrow">VOL. I — MODERN HANBOK · ROYAL FUSION</p>
+      <h1><span data-i18n-html="hanbokH1">The Hanbok <em>Collection</em></span> <span class="h1-en" data-i18n="hanbokH1Sub">ROYAL COURT EDITION</span></h1>
+      <p class="lede" data-i18n-html="hanbokLede">Tap a model to <b>spin 360°</b> and <b>zoom in close</b>. Switch expressions, then <b>change outfits</b> and watch the hanbok transform live on stage.</p>
     </div>
 
     <div class="armory hanbok-layout">
-      <aside class="roster" id="charRoster" aria-label="한복 모델 4인"></aside>
+      <aside class="roster" id="charRoster" aria-label="Four hanbok models"></aside>
 
-      <section class="stage-wrap" aria-label="한복 모델 쇼케이스 무대">
+      <section class="stage-wrap" aria-label="Hanbok model showcase stage">
         <div class="stage stage-char" id="charStage">
           <div class="stage-frame" id="charFrame">
             <div class="frame-hair" aria-hidden="true"></div>
@@ -182,59 +200,75 @@
             <canvas id="charAmbientCanvas" class="fx-layer ambient" aria-hidden="true"></canvas>
 
             <div class="stage-badge grade-badge" id="charGrade">ROYAL</div>
-            <div class="stage-tier-pill" id="charCaption">우아한 시선</div>
+            <div class="stage-tier-pill" id="charCaption">Enchanting Smile</div>
             <img class="stage-seal" src="assets/brand/knj_seal_256.webp" alt="" aria-hidden="true" data-seal="knj">
 
             <div class="turntable char-turntable" id="charTurntable">
               <div class="char-3d" id="char3d">
-                <img id="charImgBase" class="char-img base" src="assets/characters/seoyeon_neutral.webp" alt="" draggable="false">
-                <img id="charImgTop" class="char-img top" src="assets/characters/seoyeon_smile.webp" alt="공주 서연" draggable="false">
+                <img id="charImgBase" class="char-img base" src="assets/characters/outfits/seoyeon_royallong_neutral.webp" alt="" draggable="false">
+                <img id="charImgTop" class="char-img top" src="assets/characters/outfits/seoyeon_royallong_smile.webp" alt="Princess Seo-yeon" draggable="false">
               </div>
               <div class="stage-shadow" aria-hidden="true"></div>
             </div>
 
             <canvas id="charBurstCanvas" class="fx-layer slash" aria-hidden="true"></canvas>
+            <div class="outfit-sweep" id="outfitSweep" aria-hidden="true"></div>
             <div class="flash-layer soft" id="charFlash" aria-hidden="true"></div>
 
             <div class="drag-hint" aria-hidden="true">
               <svg viewBox="0 0 24 24"><path d="M8 12h8M8 12l3-3M8 12l3 3M16 12l-3-3M16 12l-3 3" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-              드래그하여 회전
+              <span data-i18n="dragHint">Drag to rotate</span>
             </div>
           </div>
         </div>
         <div class="stage-actions">
           <button id="smileBtn" class="btn-primary" type="button">
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><circle cx="18.5" cy="17.5" r="1.4" fill="currentColor"/></svg>
-            <span class="bp-kr" id="smileBtnKr">미소 짓기</span><span class="bp-en">SMILE</span>
+            <span class="bp-kr" id="smileBtnKr">Smile</span><span class="bp-en" data-i18n="smileSub">ENCHANTING</span>
           </button>
-          <button id="zoomBtn" class="btn-ghost" type="button">⊕ 클로즈업</button>
-          <button id="charSpinBtn" class="btn-ghost" type="button">⟳ 360° 회전</button>
+          <button id="zoomBtn" class="btn-ghost" type="button">⊕ Close-up</button>
+          <button id="charSpinBtn" class="btn-ghost" type="button" data-i18n="charSpinBtn">⟳ 360° Spin</button>
         </div>
       </section>
 
-      <aside class="detail" id="charDetail" aria-label="한복 모델 상세 정보">
+      <aside class="detail" id="charDetail" aria-label="Hanbok model details">
         <div class="detail-head">
           <div class="detail-topline">
-            <span class="grade-chip" id="cGrade">ROYAL</span>
-            <span class="detail-title-tag" id="cRole">매력 지원</span>
+            <span class="grade-chip" id="cGrade">ROYAL · 로열</span>
+            <span class="detail-title-tag" id="cRole">Charisma Support</span>
           </div>
-          <h2 id="cName">공주 서연</h2>
-          <p class="d-sub"><span id="cNameEn">Princess Seo-yeon</span> · <span id="cRoleEn">Charisma support</span></p>
+          <h2 id="cName">Princess Seo-yeon</h2>
+          <p class="d-sub"><span id="cNameAlt">공주 서연</span> · <span id="cRoleEn">Charisma Support</span></p>
           <p class="d-lore" id="cLore"></p>
         </div>
 
-        <section class="panel expr-block" aria-label="표정">
-          <div class="block-head"><h3>표정 <span class="h3-sub">EXPRESSION</span></h3><span class="equipped-name" id="cExprName">미소</span></div>
-          <div class="expr-switch" id="exprSwitch" role="group" aria-label="표정 선택">
-            <button type="button" data-expr="neutral">무표정</button>
-            <button type="button" data-expr="smile" class="is-active">미소</button>
-            <button type="button" data-expr="determined">결의</button>
+        <section class="panel expr-block" aria-label="Expression">
+          <div class="block-head"><h3><span data-i18n="exprTitle">Expression</span> <span class="h3-sub" data-i18n="exprSub">MOOD</span></h3><span class="equipped-name" id="cExprName">Smile</span></div>
+          <div class="expr-switch" id="exprSwitch" role="group" aria-label="Choose expression">
+            <button type="button" data-expr="neutral" data-i18n="exprNeutral">Neutral</button>
+            <button type="button" data-expr="smile" class="is-active" data-i18n="exprSmile">Smile</button>
+            <button type="button" data-expr="determined" data-i18n="exprFierce">Fierce</button>
           </div>
-          <p class="expr-note" id="cExprNote">미소 — 매혹적인 미소</p>
+          <p class="expr-note" id="cExprNote">Smile — Enchanting Smile</p>
         </section>
 
-        <section class="panel stats-block" aria-label="캐릭터 능력치">
-          <div class="block-head"><h3>능력치 <span class="h3-sub">STATS</span></h3><span class="legend"><i class="lg lg-base"></i>0–100</span></div>
+        <section class="panel outfit-block" id="outfitBlock" aria-label="Change outfit">
+          <div class="block-head">
+            <h3><span data-i18n="outfitTitle">Change Outfit</span> <span class="h3-sub" data-i18n="outfitSub">TRY ON HANBOK</span></h3>
+            <span class="equipped-name" id="cOutfitName">Royal Crimson Long Skirt</span>
+          </div>
+          <div class="outfit-grid" id="outfitGrid" role="radiogroup" aria-label="Try on hanbok outfits"></div>
+          <p class="outfit-desc" id="cOutfitDesc"></p>
+          <a id="outfitBuy" class="btn-buy-pack" href="https://ivystudio.itch.io/modern-hanbok-royal-fusion-vol-1" target="_blank" rel="noopener">
+            <span class="buy-ico" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M12 3v11m0 0l-4-4m4 4l4-4M4 17v2a2 2 0 002 2h12a2 2 0 002-2v-2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+            <span class="buy-text"><b data-i18n="outfitBuyTitle">Buy Pack — $7.99</b><small data-i18n="outfitBuySub">Unlock every outfit, expression &amp; asset · instant download ↗</small></span>
+          </a>
+        </section>
+
+        <section class="panel stats-block" aria-label="Character stats">
+          <div class="block-head"><h3><span data-i18n="statsTitle">Stats</span> <span class="h3-sub" data-i18n="statsSub">STATS</span></h3><span class="legend"><i class="lg lg-base"></i>0–100</span></div>
           <ul class="stat-list char-stat-list" id="cStats"></ul>
         </section>
 
@@ -242,26 +276,30 @@
           <span class="itch-mark" aria-hidden="true">
             <svg viewBox="0 0 24 24"><path d="M3 6.5C3 5.1 4.1 4 5.5 4h13C19.9 4 21 5.1 21 6.5v11c0 1.4-1.1 2.5-2.5 2.5h-13C4.1 20 3 18.9 3 17.5v-11z" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M8 15.5V9l2.6 3.2L13.2 9v6.5M15.5 9v3.2c0 1.4 2.5 1.4 2.5 0V9" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
           </span>
-          <span class="itch-text"><b>itch.io에서 구매</b><small>Modern Hanbok — Royal Fusion Vol.1 ↗</small></span>
+          <span class="itch-text"><b data-i18n="buyTitle">Buy on itch.io — $7.99</b><small data-i18n="buySub">Modern Hanbok — Royal Fusion Vol.1 · instant download ↗</small></span>
         </a>
-        <a class="btn-ink" href="https://ivystudio.itch.io/modern-hanbok-royal-fusion-free-sampler" target="_blank" rel="noopener">무료 샘플러 먼저 받아보기 ↗</a>
+        <a class="btn-ink" id="samplerLink" href="https://ivystudio.itch.io/modern-hanbok-royal-fusion-free-sampler" target="_blank" rel="noopener" data-i18n="samplerHanbok">Download the free sampler ↗</a>
       </aside>
     </div>
   </section>
 </main>
 
+<div class="mobile-buy" id="mobileBuy">
+  <a id="mobileBuyLink" href="https://ivystudio.itch.io/joseon-royal-armory-swords-norigae-vol-1" target="_blank" rel="noopener">Buy Swords · $7.99 ↗</a>
+</div>
+
 <footer class="site-foot">
   <div class="foot-brand">
     <span class="foot-mark">IVY STUDIO</span>
     <span class="foot-sep">·</span>
-    <span>Royal Armory — 조선의 名劍 &amp; Modern Hanbok Royal Fusion Vol.1 쇼케이스</span>
+    <span data-i18n="footTag">Royal Armory — Joseon Royal Swords &amp; Modern Hanbok Royal Fusion</span>
     <span class="foot-sep">·</span>
-    <span>© 2026 김남진 (Kim Nam Jin)</span>
+    <span>© 2026 Kim Nam Jin (김남진)</span>
   </div>
   <div class="foot-meta">
     <span>AI-assisted original artwork</span>
     <span class="foot-sep">·</span>
-    <span class="foot-seal-chip"><img src="assets/brand/knj_seal_64.webp" alt="" width="14" height="14">김남진 인장 · 디지털 소유권 서명</span>
+    <span class="foot-seal-chip"><img src="assets/brand/knj_seal_64.webp" alt="" width="14" height="14"><span data-i18n="footSeal">Kim Nam Jin Seal · Digital ownership signature</span></span>
     <span class="foot-sep">·</span>
     <a href="SHA256_MANIFEST.json" target="_blank" rel="noopener">SHA256_MANIFEST.json</a>
     <span class="foot-sep">·</span>

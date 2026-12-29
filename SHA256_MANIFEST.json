@@ -6,7 +6,7 @@
   "studio": "Ivy Studio",
   "author": "Kim Nam Jin (김남진) / Ivy Studio",
   "copyright": "© 2026 Kim Nam Jin (Ivy Studio). All rights reserved.",
-  "generated_at": "2026-12-29T23:36:07+09:00",
+  "generated_at": "2026-12-30T08:44:08+09:00",
   "brand_seal": {
     "asset": "assets/brand/knj_seal_512.png",
     "source": "work/brand-logo/kimnamjin/final/knj_seal_transparent.png",
@@ -17,21 +17,31 @@
     "method": "PNG LSB steganography on RGB channels, transparent pixels first",
     "magic": "KNJRA1",
     "payload": "KNJRA1 (6 bytes) + SHA256(pixel RGBA content) (32 bytes)",
-    "png_files_signed": 25
+    "png_files_signed": 44
   },
   "counts": {
-    "files": 62,
-    "png_signed": 25
+    "files": 107,
+    "png_signed": 44
   },
-  "manifest_digest": "a07c11daca20523588316f62a4de045a4fa7f548e73895b56021694eaf5d169a",
+  "manifest_digest": "3643aae66fe819493ec28562bf93dac273c52b7cd2f1ab29af8bbbe3aea18462",
   "files": [
     {
+      "path": ".gitignore",
+      "bytes": 135,
+      "sha256": "90a609ea407114a228e1a620fb24fd6b120117b8bb8acc8081c0bbb506c52820"
+    },
+    {
+      "path": "LICENSE.txt",
+      "bytes": 961,
+      "sha256": "7f55d6f3e4260de203bbd7124e6eae39e4b2a43df486f81bcbf002f27a04cdfc"
+    },
+    {
       "path": "assets/brand/knj_seal_256.png",
-      "bytes": 102049,
-      "sha256": "4bea0ccf7c7d1913e1f4f0e647d255a48e938c9ea39c3eb117bb24bf3e8dfacd",
+      "bytes": 102046,
+      "sha256": "428e9a7740f3c3888da291e10e2611e557cdf35568a41474bf51afdf65af5e30",
       "width": 256,
       "height": 256,
-      "content_sha256": "65a670279f08852e1a72cdd340ac23565d49dcfa1382ea9d1af624a6b6dcb7f1",
+      "content_sha256": "ae876d3285586ff264fac903b2bb2210d3aaeb199d47bb54db56a218789487cd",
       "lsb_signature": true
     },
     {
@@ -41,11 +51,11 @@
     },
     {
       "path": "assets/brand/knj_seal_512.png",
-      "bytes": 308321,
-      "sha256": "53916ec0170d91a6d8d52481aaaa8f899dd97ddd765a76084b05ee5c6df5dc8e",
+      "bytes": 308323,
+      "sha256": "e111cb208d7e947adfacb03d1a26523d22c71f30fdbebcda4162883bfc6585be",
       "width": 512,
       "height": 512,
-      "content_sha256": "f665fdad26f660585ae68749287e9b68569b4e123ba5b7acc19373add7fcc265",
+      "content_sha256": "f8f583c2ec72bf584292a40408f4bab3a7908b2ae75822138ff371de7fa46910",
       "lsb_signature": true
     },
     {
@@ -114,9 +124,291 @@
       "sha256": "cd0991d6d830deee3cc37feffe9d9ee9a0f07e92ca5d2d02791410ac0f4b58ac"
     },
     {
+      "path": "assets/characters/outfits/hana_blossom_determined.webp",
+      "bytes": 101908,
+      "sha256": "9018c920461f7417f9e25903d2ae03c3fe91413d584d1b054d9f485b663d65a4"
+    },
+    {
+      "path": "assets/characters/outfits/hana_blossom_neutral.webp",
+      "bytes": 100338,
+      "sha256": "be92fbc8337dc0cb519fe4be07c7789bcfaa816d18df5c7fcf5bb76c938b31ff"
+    },
+    {
+      "path": "assets/characters/outfits/hana_blossom_smile.webp",
+      "bytes": 102006,
+      "sha256": "d4feb15e6368362d821df896f54ece36fdcf0d7f21a9445fb9737c8ba702b056"
+    },
+    {
+      "path": "assets/characters/outfits/hana_blossom_thumb.webp",
+      "bytes": 37566,
+      "sha256": "80c76ce30995c78a91f52f2728e2a41080541de580e0a78de4c3b0e5369b33b5"
+    },
+    {
+      "path": "assets/characters/outfits/jaehyun_crimson_determined.webp",
+      "bytes": 95786,
+      "sha256": "a7b76e72c5aa2d723a9b09979131661b455c0e02f07ab4670f6d8b98de8302a3"
+    },
+    {
+      "path": "assets/characters/outfits/jaehyun_crimson_neutral.webp",
+      "bytes": 96164,
+      "sha256": "1b4d7f2a61e0f9dd470185737f0a66f0195733ca2bf7302dc7d4c579a3704364"
+    },
+    {
+      "path": "assets/characters/outfits/jaehyun_crimson_smile.webp",
+      "bytes": 95854,
+      "sha256": "72a452b527110dabfd487efa914430030082146ac588de35c3dd6a60ca220a5b"
+    },
+    {
+      "path": "assets/characters/outfits/jaehyun_crimson_thumb.webp",
+      "bytes": 33034,
+      "sha256": "e68c45b2a23e483f816af798c97fb3c66053bd68d8be56e84bd8d936306d26bc"
+    },
+    {
+      "path": "assets/characters/outfits/minjun_midnight_determined.webp",
+      "bytes": 78424,
+      "sha256": "50787b337543e1722a51862ed8d5cc21641841e1c343252c54321a9b691dcae0"
+    },
+    {
+      "path": "assets/characters/outfits/minjun_midnight_neutral.webp",
+      "bytes": 78542,
+      "sha256": "6d1d8499f93d16f54ee94c4a2968a2f7d9b328c44789afd19554ea614243bb6a"
+    },
+    {
+      "path": "assets/characters/outfits/minjun_midnight_smile.webp",
+      "bytes": 78494,
+      "sha256": "a041e3d6181be155f7f680d891977d4ca74b0372506be7d2e73ea4dc2cb4eb90"
+    },
+    {
+      "path": "assets/characters/outfits/minjun_midnight_thumb.webp",
+      "bytes": 28964,
+      "sha256": "ee68bc4a386932fd5a98625fd75922f46f050151c9c8e1f8a898e53f03b16d8c"
+    },
+    {
+      "path": "assets/characters/outfits/png/hana_blossom_determined.png",
+      "bytes": 643071,
+      "sha256": "a52c4cbc7209a783aa08fe6defb9026e81033b59ca3e08920ceb65dcb53df85b",
+      "width": 768,
+      "height": 1152,
+      "content_sha256": "9583c41d373b7142bf69682a631a07257f334295ad673de5720006fde3aab62e",
+      "lsb_signature": true
+    },
+    {
+      "path": "assets/characters/outfits/png/hana_blossom_neutral.png",
+      "bytes": 644182,
+      "sha256": "9999549621a1748c0474007e7b4aed240df84ab4395a4aded8ac783c9683ad66",
+      "width": 768,
+      "height": 1152,
+      "content_sha256": "1c336c80a17b9cea8228b4cd52db008bc7ca65c2a6bbbeabbd55d76d6cf3092e",
+      "lsb_signature": true
+    },
+    {
+      "path": "assets/characters/outfits/png/hana_blossom_smile.png",
+      "bytes": 643498,
+      "sha256": "3b027efc55df7275efa75812e3b10ac8c24d29331f2f2e8ab92ffb6fb054e576",
+      "width": 768,
+      "height": 1152,
+      "content_sha256": "f5dd3ef077101d9e0c9537461a16d68dcf5f08d0c1f7a9a5b4b49d319e360a9d",
+      "lsb_signature": true
+    },
+    {
+      "path": "assets/characters/outfits/png/jaehyun_crimson_determined.png",
+      "bytes": 638450,
+      "sha256": "17cd02932797a43085f554f355e82a50dcac44cda12e799fdf0db24350872049",
+      "width": 768,
+      "height": 1152,
+      "content_sha256": "c718606da4a65e910eb6c8657a6bea67403ba311f70a23923639dd4256ff323c",
+      "lsb_signature": true
+    },
+    {
+      "path": "assets/characters/outfits/png/jaehyun_crimson_neutral.png",
+      "bytes": 639357,
+      "sha256": "1b663bc579b60630dd7d50898f86905a06146f68359a0478a2a7ebbd8058d026",
+      "width": 768,
+      "height": 1152,
+      "content_sha256": "d3912b047ffe4747175f95c8e502772f6e0bc87fe5ecd5f358e034663502a59a",
+      "lsb_signature": true
+    },
+    {
+      "path": "assets/characters/outfits/png/jaehyun_crimson_smile.png",
+      "bytes": 638832,
+      "sha256": "de910c6b3444263694cc7498699d6b41bb9197caf01514e7b7c31debfa88e832",
+      "width": 768,
+      "height": 1152,
+      "content_sha256": "8de735107a9d4fce1f31e3a1dbbb832901a9206dda82db3739717be3039d7486",
+      "lsb_signature": true
+    },
+    {
+      "path": "assets/characters/outfits/png/minjun_midnight_determined.png",
+      "bytes": 549345,
+      "sha256": "88a3e1d6a0d6b1259ff8ed8a15d62697ef7a6e3d3a63c32931030f9de6c779c3",
+      "width": 768,
+      "height": 1152,
+      "content_sha256": "5af8ed1f05335354cc96bedc872523331cd4ace09b30da687e8f508f2aa305d4",
+      "lsb_signature": true
+    },
+    {
+      "path": "assets/characters/outfits/png/minjun_midnight_neutral.png",
+      "bytes": 551540,
+      "sha256": "235f4fdb3c4d5512ce059536969aa2154019c2cef02ed1b37cf5641dcdc262e4",
+      "width": 768,
+      "height": 1152,
+      "content_sha256": "aca061924b3162855b14d7546d09385fb3b1bd1c5bffe8ba0bf56fee4cc2d23d",
+      "lsb_signature": true
+    },
+    {
+      "path": "assets/characters/outfits/png/minjun_midnight_smile.png",
+      "bytes": 548782,
+      "sha256": "7cf4d56e5cd140c67ad18a8ac3038f09c13da97a0479fbdb7526839b50343ea4",
+      "width": 768,
+      "height": 1152,
+      "content_sha256": "0c2c075afa44ca6057d004e88741bc17eeb388aae570d955c2108fa5e0cbba8f",
+      "lsb_signature": true
+    },
+    {
+      "path": "assets/characters/outfits/png/seoyeon_jade_determined.png",
+      "bytes": 690017,
+      "sha256": "0e7ffacca5ced0b97b7d6536e7b7f130bcdc9442bc638e8c02353f507fb5e534",
+      "width": 768,
+      "height": 1152,
+      "content_sha256": "9140f12bd6d573d1f073fa774e660ce7979fbbe8dd4e2eca01a4b85a4b1ef5a7",
+      "lsb_signature": true
+    },
+    {
+      "path": "assets/characters/outfits/png/seoyeon_jade_neutral.png",
+      "bytes": 690585,
+      "sha256": "163779f199fde9c7b937e5a55245ac3f062c1e529c70f5d3551c3d9156329d51",
+      "width": 768,
+      "height": 1152,
+      "content_sha256": "d0a1f5747a584d128f79db0a5d5725aa036c55cf65a846b70882ca3950f29ff4",
+      "lsb_signature": true
+    },
+    {
+      "path": "assets/characters/outfits/png/seoyeon_jade_smile.png",
+      "bytes": 690312,
+      "sha256": "0938fef1b5046543a76f408d2a5009bf1e2e47b34fb3d4bb4a6149b4e9c59368",
+      "width": 768,
+      "height": 1152,
+      "content_sha256": "87a780eba623efb94dc706df7b33caf1373867b82b9b6363d05fc4bc456deaf5",
+      "lsb_signature": true
+    },
+    {
+      "path": "assets/characters/outfits/png/seoyeon_midnight_determined.png",
+      "bytes": 686018,
+      "sha256": "bed138db928c99487cc6059e6ec5206017f9051e184c1c747f5af16799e006cd",
+      "width": 768,
+      "height": 1152,
+      "content_sha256": "813b130026d273c5b68a338f9301b324eff281e951e2f002cd6bf3fe0a177971",
+      "lsb_signature": true
+    },
+    {
+      "path": "assets/characters/outfits/png/seoyeon_midnight_neutral.png",
+      "bytes": 686144,
+      "sha256": "a027c0fa56a6bf07d0fa170b5946b973d96c5aa1f9fe99c5120fe1c1535ad7c9",
+      "width": 768,
+      "height": 1152,
+      "content_sha256": "2e17560cb1d51bf57dc8ba7119179db47b69af5f4cf934619603ff229ebaa780",
+      "lsb_signature": true
+    },
+    {
+      "path": "assets/characters/outfits/png/seoyeon_midnight_smile.png",
+      "bytes": 685912,
+      "sha256": "ecbcbd1fe0c835dec1e4f1eca46a801453367ededf52980d6c2c3e91c31bef22",
+      "width": 768,
+      "height": 1152,
+      "content_sha256": "ddee102e13ba90c8be9c6af902c8ee88c0a08a64712098a3f7cc8fc81f0ad060",
+      "lsb_signature": true
+    },
+    {
+      "path": "assets/characters/outfits/png/seoyeon_royallong_determined.png",
+      "bytes": 788233,
+      "sha256": "d3e4bf2917bcd7c4cde190a01bfe14b5fae46182e43f19144a403ad925a784da",
+      "width": 768,
+      "height": 1152,
+      "content_sha256": "916a217c06342d0571b5a11d5dd80809f3f352c420c685870daddcd41186552c",
+      "lsb_signature": true
+    },
+    {
+      "path": "assets/characters/outfits/png/seoyeon_royallong_neutral.png",
+      "bytes": 788737,
+      "sha256": "c97c8fc21345b5bacaf4075fcf021121cd9b9bef3ebd65bd6fb41a22a935e436",
+      "width": 768,
+      "height": 1152,
+      "content_sha256": "aef6c6d903ebdf813455227aa6de33571f65eb63bcd085c1cb40d98645145717",
+      "lsb_signature": true
+    },
+    {
+      "path": "assets/characters/outfits/png/seoyeon_royallong_smile.png",
+      "bytes": 788124,
+      "sha256": "1846bb4ecbef91222db6e9c37391dca9ca7a2a809d40425cecf273e1fe2b9c23",
+      "width": 768,
+      "height": 1152,
+      "content_sha256": "5f29c4fdd4b984dc727db07bb1d5125c1d7d27bd723b5e61671cabfd8d48bd98",
+      "lsb_signature": true
+    },
+    {
+      "path": "assets/characters/outfits/seoyeon_jade_determined.webp",
+      "bytes": 114410,
+      "sha256": "ca893608fcea23381ae97eadf0fe2096a4d60d0f5a4e8ba827f195acd838c196"
+    },
+    {
+      "path": "assets/characters/outfits/seoyeon_jade_neutral.webp",
+      "bytes": 115072,
+      "sha256": "954289eba701900dbe469523698ca08e4eaa24a259044ae9bd4dca356284f02e"
+    },
+    {
+      "path": "assets/characters/outfits/seoyeon_jade_smile.webp",
+      "bytes": 114336,
+      "sha256": "fe2502fc2f49dc5ad325a17b0c60dcf21f7a70d68b7112d44b1e6dd3d8ad7aaf"
+    },
+    {
+      "path": "assets/characters/outfits/seoyeon_jade_thumb.webp",
+      "bytes": 43692,
+      "sha256": "10a3832e16a4c460d6d4f9e5df80725f6518d5b8b9408308299069a640247164"
+    },
+    {
+      "path": "assets/characters/outfits/seoyeon_midnight_determined.webp",
+      "bytes": 115008,
+      "sha256": "15a6a7048ce4f4fc6dd5ed1fcdda240cbc3fda7a1a2c7b7459890e370c4d9249"
+    },
+    {
+      "path": "assets/characters/outfits/seoyeon_midnight_neutral.webp",
+      "bytes": 115386,
+      "sha256": "582a161708278d453d5a255bf9390c00a91ba107c376e4364020f4974fc57ee5"
+    },
+    {
+      "path": "assets/characters/outfits/seoyeon_midnight_smile.webp",
+      "bytes": 114964,
+      "sha256": "861c7c4b273fb82905c1532c93f8143c89c1fafc0d0265fbce28b4058733596f"
+    },
+    {
+      "path": "assets/characters/outfits/seoyeon_midnight_thumb.webp",
+      "bytes": 41542,
+      "sha256": "959ed06b0e79f587cabdfb40cb15cb3bd9609ef95be26543149ffb5f7bc4757e"
+    },
+    {
+      "path": "assets/characters/outfits/seoyeon_royallong_determined.webp",
+      "bytes": 136632,
+      "sha256": "2dc71864ca94151362da38649d7c950b9ac79d5b461364ee74f1a884bce14e32"
+    },
+    {
+      "path": "assets/characters/outfits/seoyeon_royallong_neutral.webp",
+      "bytes": 136920,
+      "sha256": "2aa9a47bec3bd709db93b92404d2a6ddf80258c91e46aa043bd32110025f34c7"
+    },
+    {
+      "path": "assets/characters/outfits/seoyeon_royallong_smile.webp",
+      "bytes": 136548,
+      "sha256": "703bd468ab447c2ff8f350dcedf9fd1cffe021aae264e00a647609b76f9a1901"
+    },
+    {
+      "path": "assets/characters/outfits/seoyeon_royallong_thumb.webp",
+      "bytes": 47906,
+      "sha256": "7d3bb3992bedb37ed0423ef2f8b4e4b84df3ddd686ac9f587fa390cc71ac13ec"
+    },
+    {
       "path": "assets/characters/png/hana_determined.png",
       "bytes": 599223,
-      "sha256": "062987a68feb95c87e25c04c9ee6380ca930d7de2458344861c0209f9e8b2166",
+      "sha256": "9c39010f36b22e0b961caf997b12ee2c74e8ef6f095177a376961711acb32990",
       "width": 768,
       "height": 1152,
       "content_sha256": "13f2ef43405b638f7b5edf95b6d2558c3b54b771194ccf80d1d0e88c3b0140c2",
@@ -125,7 +417,7 @@
     {
       "path": "assets/characters/png/hana_neutral.png",
       "bytes": 599174,
-      "sha256": "e4948f2ca8e45faed61079f59f2c19eb1448f8ee405db194fa568f54873d2f3a",
+      "sha256": "8e704c8adcc4922389fabbd9411a67c4ce5b54e6eddb7722b5ce89dd57264ec1",
       "width": 768,
       "height": 1152,
       "content_sha256": "b1cd462118398ba120d402443d6decf3e2cadc9df57e280affc96c63f281fd56",
@@ -134,7 +426,7 @@
     {
       "path": "assets/characters/png/hana_smile.png",
       "bytes": 599571,
-      "sha256": "d850ffc117e4c296364daaf462f26ebdaf4eda7260154028cdddf015c687ad56",
+      "sha256": "3824f23080f5a999a99bb91381f33123a5b6c6329fe8d72dd2815d6fc4613035",
       "width": 768,
       "height": 1152,
       "content_sha256": "dfd17ee4b46f1307e4ec62d824f18bbc5a4e279b4a9a0b79037560e25dc48a90",
@@ -143,7 +435,7 @@
     {
       "path": "assets/characters/png/jaehyun_determined.png",
       "bytes": 475246,
-      "sha256": "5c95a4665a991148ed0769d15a7ed4d18b081da83cb412ae3c14628f2b6558e2",
+      "sha256": "79bbd1f075586aa3d591750a846d79dc23b0ca2548f88ec16b5e17ff804febf9",
       "width": 768,
       "height": 1152,
       "content_sha256": "9c7b8480c905a074a6957efbebe5ba719490dd1f9b28d70f2543360bf0ac5927",
@@ -152,7 +444,7 @@
     {
       "path": "assets/characters/png/jaehyun_neutral.png",
       "bytes": 475377,
-      "sha256": "bb573e67ab46753a6a80d40df5061c62fdfcfc2f3ba045d4467a132026842fa6",
+      "sha256": "13819b1626205a5177ba82ed984bf085fb96a238a09195f0f3935fc7e865659d",
       "width": 768,
       "height": 1152,
       "content_sha256": "27689e84bc27bc980b3fd5492ffa976a7667a103e978fbfa816f8fe38c11c55d",
@@ -161,7 +453,7 @@
     {
       "path": "assets/characters/png/jaehyun_smile.png",
       "bytes": 475075,
-      "sha256": "f36a9ee9a8a69cec9ca2abbe35bf3fd8445bd913106b83b08d1dc730a8c1dd05",
+      "sha256": "3c8ffeb58fa65224110908497bca614e0c6687e405dc8ba8952fcf14dbe00b74",
       "width": 768,
       "height": 1152,
       "content_sha256": "5dd5effc82a53d37bf624817a51cb6e2cd9358e0868b70e01727ca95fbd9c7ef",
@@ -170,7 +462,7 @@
     {
       "path": "assets/characters/png/minjun_determined.png",
       "bytes": 451610,
-      "sha256": "5cc74f0d3b1f4984585837f8e1b2562a8bf3a7de18cb152ce805f95f3dd2933c",
+      "sha256": "ec8c97205f528c481fe96128047995b6fffd595cdf9a3d346f9c2bd518427117",
       "width": 768,
       "height": 1152,
       "content_sha256": "26879d23d14a56411c5c4a927d5e6604f555cb987fe590b10cff03bd75a8257b",
@@ -179,7 +471,7 @@
     {
       "path": "assets/characters/png/minjun_neutral.png",
       "bytes": 451741,
-      "sha256": "16c591315b31998f3f3c196319dfab529ed5b6b6aa04f8e1e2392b05cf3ceb57",
+      "sha256": "f609bd100f48bbeb67cce577f51df47b0e5dd0bc9e2350a22bb14510045f8c95",
       "width": 768,
       "height": 1152,
       "content_sha256": "334fe097c66c78bd51a86694c7b06deba7a3c16e99e772f8c7fd453a07136019",
@@ -188,7 +480,7 @@
     {
       "path": "assets/characters/png/minjun_smile.png",
       "bytes": 451615,
-      "sha256": "3887a14f017dd71b6575e515504bee9fd45266ca5039319e02e489b3cff00c6e",
+      "sha256": "8766d6fb25a7083dba7677bb8d6d3b872176be2c79bb5bda8afd7e7e0d59e192",
       "width": 768,
       "height": 1152,
       "content_sha256": "4c652b0706e2e5cfaa8e2ef84b0614b49d9d58f6ac44cf61c2490e27efd1711d",
@@ -197,7 +489,7 @@
     {
       "path": "assets/characters/png/seoyeon_determined.png",
       "bytes": 542414,
-      "sha256": "805549bda5aa616f76ee788a968f88fb01b19ff744b4da03d1e5ec75fa3d00b4",
+      "sha256": "a759cbdfb707bebd34530bd8397db71476d1f4b3a8f047d43bfb64462d954077",
       "width": 768,
       "height": 1152,
       "content_sha256": "6affed7aae47e540c8705e9d009df2b7c18f52f71a65a3c8569d3d58b744b2b0",
@@ -206,7 +498,7 @@
     {
       "path": "assets/characters/png/seoyeon_neutral.png",
       "bytes": 542243,
-      "sha256": "f4dfcd8a462e761ecd587777154a1bfb57783ee2c7af10f3f7a97efa7aab1a7b",
+      "sha256": "fb3cead0df67f9a7edb8cf2b5a2212a1f86145cbceb2d988981c423a4ab4acee",
       "width": 768,
       "height": 1152,
       "content_sha256": "bd76b9cbb4b765c65e105f59b99c202ff4d3e1a0053f430914ccae46beb3153c",
@@ -215,7 +507,7 @@
     {
       "path": "assets/characters/png/seoyeon_smile.png",
       "bytes": 542239,
-      "sha256": "94b3c0437c98b79a737c7b869d9a168228c3488023c6827dc3084c39d51d3b09",
+      "sha256": "511da04a123ef2bfc7532e2cabfcd14de8054f03101bf082acf6a1a1cf693bcd",
       "width": 768,
       "height": 1152,
       "content_sha256": "9222d47730126ddf84bc2c17672123dad2590db112a5247417dfb2e8b44b4501",
@@ -258,11 +550,11 @@
     },
     {
       "path": "assets/norigae/norigae_crimson.png",
-      "bytes": 101712,
-      "sha256": "63a5107bb721773b4501d533cb6169bc316e5106d7600ae6afb8e681d019ad47",
+      "bytes": 102520,
+      "sha256": "707f62c28254ab549700dce49561fbe00bf1cdc44400a513d46b2ae0af5caa00",
       "width": 512,
       "height": 512,
-      "content_sha256": "beb2666aae149e4a5dc5ac7c149533b2d5c65c0230cbbbf4963446cb0f134638",
+      "content_sha256": "7b565839b2903b598c718a58c867bbd52c0184aa22027df5d5a2d09315877ce8",
       "lsb_signature": true
     },
     {
@@ -272,11 +564,11 @@
     },
     {
       "path": "assets/norigae/norigae_jade.png",
-      "bytes": 104284,
-      "sha256": "f8e074d1cccb3e9291fcbbc2ee4afef113fd828824c45e7e72207e727037782e",
+      "bytes": 105063,
+      "sha256": "174be2e0aaec0521915ac6ddfb40a8d747eca2b660a6530eba465549a360fc49",
       "width": 512,
       "height": 512,
-      "content_sha256": "8e6cb0e12700600782f87165da6cd5c458c22f46df8c5c4767831dab7ecaf7a8",
+      "content_sha256": "5ca19ad4d18e3ff53b78d2432ccdaf056a78a8023cfc8c7b8b45e40bae589886",
       "lsb_signature": true
     },
     {
@@ -286,11 +578,11 @@
     },
     {
       "path": "assets/norigae/norigae_midnight.png",
-      "bytes": 103709,
-      "sha256": "a67603e2143df4e553a80e5557253b0c60b4377e213e6b188dcf489046ecf502",
+      "bytes": 104520,
+      "sha256": "8aaf9d9a6decfb05677e2cf579c2d40c84b1de65135ab1976832759ad7458290",
       "width": 512,
       "height": 512,
-      "content_sha256": "fcf02f2d7c93cd157dfceebc43cc70982ef1daeb7377701a075b7540cdafdbe9",
+      "content_sha256": "26ee97c032aaf60cb39b4cd1cbda6be08a5e1c07349b3de063ddcc49d8bf6fca",
       "lsb_signature": true
     },
     {
@@ -300,11 +592,11 @@
     },
     {
       "path": "assets/norigae/norigae_royal.png",
-      "bytes": 105163,
-      "sha256": "2dd7a065ac796ef1f2f2e4884f44b61306ed5a9644b97075a0b89a6f67c24e75",
+      "bytes": 105950,
+      "sha256": "67d8ad121b6597265c88990a817496d4d49ff0a8d3137b013d967e19bd1ec3fb",
       "width": 512,
       "height": 512,
-      "content_sha256": "c2ca980faac03a377dba3fe4f3314ca47f228c1471490076048bb45b2f1df18f",
+      "content_sha256": "4fee821a2cf7ca237381870c37cde5646712af083ccf0031939eb76ba4b38bac",
       "lsb_signature": true
     },
     {
@@ -324,20 +616,20 @@
     },
     {
       "path": "assets/og-cover.png",
-      "bytes": 242276,
-      "sha256": "7acb47a7e35187f911191039ce0ce7056d95ac4bb395cccc5b9d25dabc14e73b",
+      "bytes": 423864,
+      "sha256": "7399c4ea11434f24fc2d81efae80a7d9c0024c9fd7995f60b252763f6cc6311b",
       "width": 1200,
       "height": 630,
-      "content_sha256": "87fa737851c9ba6c344f47bcd2c990ad4e6cf28d70455bec22299f56b929e62c",
+      "content_sha256": "cbfb305f33dbab1ed6a4ed3ece6b01f04f20ca73ede87490ff895c295eddb776",
       "lsb_signature": true
     },
     {
       "path": "assets/swords/png/byeol_ungeom.png",
-      "bytes": 274964,
-      "sha256": "4641626f5120836779c68d1eb813e7647d1f843c153e7bfe776d3dfc2ff15951",
+      "bytes": 275761,
+      "sha256": "87f072167bf0a4aa5499107720417055603a411748e7db3d6599422341f9ef27",
       "width": 768,
       "height": 1536,
-      "content_sha256": "57b0610fabb9fe9f416bd90d13829241e8d05516418d17419834745af6d7df62",
+      "content_sha256": "4515b00c7612bb3ccb3d81a1a2602e195563a6ff9ad49702ce53e35a49e2944a",
       "lsb_signature": true
     },
     {
@@ -347,11 +639,11 @@
     },
     {
       "path": "assets/swords/png/gundo.png",
-      "bytes": 242359,
-      "sha256": "8f9329848a91e7b89630125c6dc3f25b70d055def420cc5e81a99b87062e45d5",
+      "bytes": 243125,
+      "sha256": "5c0df57380ef1e37e206fc54fd95ce8faece60a684f4a2a51897f43008804f33",
       "width": 768,
       "height": 1536,
-      "content_sha256": "0c21f0ecaca1554a979f16c3bcf10d11b319b0fe9aef53f609b8ad32bfe10d05",
+      "content_sha256": "e3309f14b1894c81cf39bc2c4e47cf8c15d7f5a5fd4bfda61afc3730f93ad118",
       "lsb_signature": true
     },
     {
@@ -361,11 +653,11 @@
     },
     {
       "path": "assets/swords/png/hwando.png",
-      "bytes": 377614,
-      "sha256": "891cf515da24555f7553f5584d1ddf96e074ce1011612fa688a6f2a3407ba2bc",
+      "bytes": 378394,
+      "sha256": "b07210deb249d5c4510882845c16b66460a2e81d6821b6ba676baf3e166ad1eb",
       "width": 768,
       "height": 1536,
-      "content_sha256": "420cc228a66cc30aefc6d0506d71c475af16e546828c5d1252f70ec6b0811129",
+      "content_sha256": "7ff05643fe5a5b565472010152a747840eedbee43d262a4447cff2982647c66c",
       "lsb_signature": true
     },
     {
@@ -375,11 +667,11 @@
     },
     {
       "path": "assets/swords/png/sain_geom.png",
-      "bytes": 330912,
-      "sha256": "3b73082d9293b3beb3ac75438c25270d8ccec6603fccde6c5bf2e8653ff850e9",
+      "bytes": 331708,
+      "sha256": "2f29b7295bfcc1357c2d4d5a25510f02e57548b0b0bbc58d450c62efc2e69155",
       "width": 768,
       "height": 1536,
-      "content_sha256": "4204fb9d139d962a6375e0c578da99efc0c092ecb6f537abd986b9486ecfb46b",
+      "content_sha256": "e8b15a974fdb6e88281311fc175d98a10666780e1ab4928e20599a3ce3d2a365",
       "lsb_signature": true
     },
     {
@@ -389,18 +681,18 @@
     },
     {
       "path": "css/style.css",
-      "bytes": 40022,
-      "sha256": "d3e74db229bff67fc79f3598f5c3173256485c9355ccacba7c2082acb7a6d563"
+      "bytes": 47391,
+      "sha256": "ba39a40c5849b4b64844b0aabc7f8057c36dd00f7dd50701b82d8a68f7294509"
     },
     {
       "path": "index.html",
-      "bytes": 16434,
-      "sha256": "602c113bc4e15518bc57c7361a6474b4f1b98d0c528f4a068edab48767cbf94c"
+      "bytes": 21017,
+      "sha256": "2786d779c9b3226542243267c15a171ba02b22709a72d364bc6ff1db47a52ecb"
     },
     {
       "path": "js/app.js",
-      "bytes": 32278,
-      "sha256": "a458932f4a815386e303fbacaabb4cdd9c04a0578bf1b58d754843c6de6cb377"
+      "bytes": 46087,
+      "sha256": "5e7a59276db03b25c3758aa893d5444c568d13e168676f01a6c08909187eef39"
     },
     {
       "path": "js/audio.js",
@@ -409,8 +701,8 @@
     },
     {
       "path": "js/data.js",
-      "bytes": 12455,
-      "sha256": "a71dd7f94ad746c803f0398b4ae9ecb8f2a9a624ac039b1c21a233a1af5efe86"
+      "bytes": 19985,
+      "sha256": "f9d0a4015e3f26ef828d8d371285ac5cc424c3a2d8fe75bd08b8be6b2f966be7"
     },
     {
       "path": "js/fx.js",
@@ -419,20 +711,29 @@
     },
     {
       "path": "preview/norigae_preview_sheet.png",
-      "bytes": 120834,
-      "sha256": "96a6301f05241c6315dc693dd647af91e3602066b74f65a6fcc81b2b0433d7eb",
+      "bytes": 122880,
+      "sha256": "861507098053e1517c33aa15909befabba02750fa635148d00f0b6e14258bbf4",
       "width": 1280,
       "height": 420,
-      "content_sha256": "53aadeca821b45a8050e3dec6764044553187742fe431e277405ac70c1e3bec6",
+      "content_sha256": "6d1b4a0c32b2ea72d31c43a32db39438166b548b68e4c381cfe94df87b8ec7d7",
+      "lsb_signature": true
+    },
+    {
+      "path": "preview/outfits_preview_sheet.png",
+      "bytes": 678765,
+      "sha256": "22de8ceda7e3efffcee9baa922aaf2057d52c05eea22389b5bb708e74e4623b9",
+      "width": 1920,
+      "height": 628,
+      "content_sha256": "6da735a0be18791392b9b810a5858ae1682459d445956308cd52d78c7fee0258",
       "lsb_signature": true
     },
     {
       "path": "preview/swords_preview_sheet.png",
-      "bytes": 179472,
-      "sha256": "ce0aa7f7e19ded23cbe8008ee6a11d45342b65118d61030fcc84f2821391ed3a",
+      "bytes": 182185,
+      "sha256": "a84322a3f00e62213095b9f821a436d1267249985deace283171bd22538a68c3",
       "width": 1240,
       "height": 760,
-      "content_sha256": "25c72975f59a600e4a8b45d63c41f414eced3a4001166cfe4486835ef42c030f",
+      "content_sha256": "f7af2622daafc4f1b715d3687882c7794df25c7c26674fab733834ff24f71c89",
       "lsb_signature": true
     }
   ]
