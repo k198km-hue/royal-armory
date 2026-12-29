@@ -1,0 +1,5 @@
+tools/
+stage/
+shots/_*
+assets/swords/raw/
+.DS_Store

@@ -1,0 +1,16 @@
+Royal Armory — Joseon Royal Armory: Swords & Norigae Showcase
+Copyright (c) 2026 Kim Nam Jin (김남진) / Ivy Studio. All rights reserved.
+
+This showcase and the artwork it displays (sword illustrations, norigae ornaments,
+Modern Hanbok character sprites, brand seal, preview images) are the property of
+Kim Nam Jin / Ivy Studio and are protected by copyright and a digital ownership
+signature (SHA256_MANIFEST.json + embedded PNG LSB signatures, magic KNJRA1).
+
+- Browsing, sharing the showcase link, and personal evaluation are welcome.
+- Redistribution, resale, or commercial use of the artwork requires a license
+  from Ivy Studio (see the itch.io store: https://ivystudio.itch.io/).
+- Modern Hanbok characters are licensed under the Modern Hanbok — Royal Fusion
+  Vol. 1 asset pack license (purchasable on itch.io).
+
+Artwork is AI-assisted original work; see each product page for the AI disclosure.
+Contact: Ivy Studio — https://ivystudio.itch.io/
