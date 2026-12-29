@@ -3,3 +3,7 @@ stage/
 shots/_*
 assets/swords/raw/
 .DS_Store
+dist/
+preview/contact_sheet_pack.png
+preview/free_sampler_preview.png
+shots/live_*
