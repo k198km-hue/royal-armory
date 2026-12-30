@@ -16,7 +16,7 @@
     soundOn: { en: 'SOUND ON', kr: 'SOUND ON' },
     soundOff: { en: 'SOUND OFF', kr: 'SOUND OFF' },
     topBuySwords: { en: 'Buy Swords · $7.99', kr: '검 세트 · $7.99' },
-    topBuyHanbok: { en: 'Buy Hanbok · $7.99', kr: '한복 세트 · $7.99' },
+    topBuyHanbok: { en: 'Buy on Gumroad · $7.99', kr: '검로드 구매 · $7.99' },
     mobileBuySwords: { en: 'Buy Sword Pack · $7.99 ↗', kr: '검 에셋팩 구매 · $7.99 ↗' },
     mobileBuyHanbok: { en: 'Buy Hanbok Pack · $7.99 ↗', kr: '한복 에셋팩 구매 · $7.99 ↗' },
     swordEyebrow: { en: 'VOL. II — JOSEON ROYAL ARMORY', kr: 'VOL. II — JOSEON ROYAL ARMORY' },
@@ -51,8 +51,8 @@
     hanbokH1: { en: 'The Hanbok <em>Collection</em>', kr: '한복 모델 <em>4인</em>' },
     hanbokH1Sub: { en: 'ROYAL COURT EDITION', kr: 'Hanbok Models' },
     hanbokLede: {
-      en: 'Tap a model to <b>spin 360°</b> and <b>zoom in close</b>. Switch expressions, then <b>change outfits</b> and watch the hanbok transform live on stage.',
-      kr: '카드를 누르면 <b>360° 회전</b>과 <b>클로즈업</b>, 그리고 <b>매혹적인 미소</b> · <b>꽃미남 미소</b>로 변합니다. 이제 <b>한복 갈아입기</b>까지 — 무대에서 바로 옷이 바뀝니다.'
+      en: 'Tap a model to <b>spin 360°</b> and <b>zoom in close</b>. Switch expressions, <b>change outfits</b>, then <b>tap any royal item</b> — it spins on, your model wears it, and stats update live.',
+      kr: '카드를 누르면 <b>360° 회전</b>과 <b>클로즈업</b>, 그리고 <b>매혹적인 미소</b> · <b>꽃미남 미소</b>로 변합니다. <b>한복 갈아입기</b>에 이어, <b>로열 아이템</b>을 누르면 모델이 바로 착용하고 능력치가 합산됩니다.'
     },
     smileDo: { en: 'Smile', kr: '미소 짓기' },
     smileAgain: { en: 'Smile Again', kr: '다시 미소 짓기' },
@@ -67,9 +67,28 @@
     exprFierce: { en: 'Fierce', kr: '결의' },
     outfitTitle: { en: 'Change Outfit', kr: '한복 갈아입기' },
     outfitSub: { en: 'TRY ON HANBOK', kr: '입어보기' },
-    outfitBuyTitle: { en: 'Buy Pack — $7.99', kr: '에셋팩 구매 — $7.99' },
-    outfitBuySub: { en: 'Unlock every outfit, expression & asset · instant download ↗', kr: '모든 한복·표정·에셋까지 즉시 다운로드 ↗' },
+    outfitBuyTitle: { en: 'Buy on Gumroad — $7.99', kr: '검로드 구매 — $7.99' },
+    outfitBuySub: { en: 'One click · unlock every outfit, item, expression & asset · instant download ↗', kr: '원클릭 · 모든 한복·아이템·표정·에셋까지 즉시 다운로드 ↗' },
+    outfitItch: { en: 'or buy on itch.io — $7.99 ↗', kr: '또는 itch.io에서 구매 — $7.99 ↗' },
     buyTitle: { en: 'Buy on itch.io — $7.99', kr: 'itch.io에서 구매 — $7.99' },
+    legendItem: { en: 'Items', kr: '아이템' },
+    itemTrayTitle: { en: 'Royal Items', kr: '로열 아이템' },
+    itemTraySub: { en: 'TAP TO TRY ON', kr: '눌러서 착용' },
+    itemTrayHint: { en: 'Tap any item — it spins on, your model wears it, and stats update live.', kr: '아이템을 누르면 회전하며 착용되고, 모델에 입혀지며 능력치가 바로 합산됩니다.' },
+    itemMore: { en: '+ Show all 24 icons', kr: '+ 아이콘 24종 모두 보기' },
+    itemLess: { en: '− Hide extra icons', kr: '− 접기' },
+    itemTitle: { en: 'Royal Item', kr: '로열 아이템' },
+    itemSub: { en: 'TRY ON ITEM', kr: '입어보기' },
+    itemNoneName: { en: 'No item equipped', kr: '착용한 아이템 없음' },
+    itemNoneDesc: { en: 'Tap an item slot to put it on your model. Stats add up live, and tap again to take it off.', kr: '아이템 슬롯을 누르면 모델이 바로 착용합니다. 능력치가 실시간으로 합산되고, 다시 누르면 벗습니다.' },
+    itemBuyTitle: { en: 'Get all 24 items — Gumroad $7.99', kr: '아이템 24종 전체 구매 — 검로드 $7.99' },
+    itemBuySub: { en: 'One click · 24 icons + 6 outfits + 180+ files · instant download ↗', kr: '원클릭 · 아이콘 24종 + 한복 6벌 + 180개 파일 · 즉시 다운로드 ↗' },
+    itemBuyItch: { en: 'or buy on itch.io — $7.99 ↗', kr: '또는 itch.io에서 구매 — $7.99 ↗' },
+    itemEquippedFmt: { en: '{n} / {max} equipped', kr: '착용 {n} / {max}' },
+    itemWornFmt: { en: 'Worn by {n} · tap again to take off', kr: '{n} 착용 중 · 다시 누르면 벗기' },
+    itemNotWornFmt: { en: 'Not worn — tap the slot to put it on {n}', kr: '미착용 · 슬롯을 누르면 {n}에게 입히기' },
+    itemSumFmt: { en: 'Item bonus <b>+{tot}</b> · {n} equipped · Worn by {name}', kr: '아이템 보너스 <b>+{tot}</b> · {n}개 착용 · {name}' },
+    itemSumNone: { en: 'No items worn — base stats only.', kr: '착용한 아이템 없음 — 기본 능력치만 표시.' },
     buySub: { en: 'Modern Hanbok — Royal Fusion Vol.1 · instant download ↗', kr: 'Modern Hanbok — Royal Fusion Vol.1 · 즉시 다운로드 ↗' },
     samplerHanbok: { en: 'Download the free sampler ↗', kr: '무료 샘플러 먼저 받아보기 ↗' },
     footTag: { en: 'Royal Armory — Joseon Royal Swords & Modern Hanbok Royal Fusion', kr: 'Royal Armory — 조선의 名劍 & Modern Hanbok Royal Fusion Vol.1 쇼케이스' },
@@ -93,8 +112,13 @@
     charId: 'seoyeon',
     expr: 'smile',
     zoom: false,
-    outfits: { seoyeon: 'royallong', hana: 'vol1', jaehyun: 'vol1', minjun: 'vol1' }
+    outfits: { seoyeon: 'royallong', hana: 'vol1', jaehyun: 'vol1', minjun: 'vol1' },
+    equipped: { seoyeon: [], hana: [], jaehyun: [], minjun: [] },
+    itemSel: null,
+    itemAllOpen: false
   };
+  var MAX_EQUIPPED = 6;
+  var SLOT_KR = { top: '상의', bottom: '하의', outerwear: '겉옷', headwear: '머리장식', footwear: '신발', sash: '허리띠', charm: '장신구', hairpin: '머리장식', ribbon: '댕기', handheld: '소지품', gadget: '보따리', ring: '반지', bag: '가방', earring: '귀걸이' };
   function lv() { return state.levels[state.swordId] || 0; }
   var STORE_KEY = 'ra.showcase.v2';
 
@@ -130,6 +154,20 @@
           if (RA.OUTFITS[c.id] && RA.OUTFITS[c.id].some(function (o) { return o.id === oid; })) state.outfits[c.id] = oid;
         });
       }
+      if (s.equipped && typeof s.equipped === 'object') {
+        RA.CHARACTERS.forEach(function (c) {
+          var list = s.equipped[c.id];
+          if (Array.isArray(list)) {
+            var seen = {};
+            state.equipped[c.id] = list.filter(function (id) {
+              if (seen[id] || !RA.ITEMS.some(function (it) { return it.id === id; })) return false;
+              seen[id] = true; return true;
+            }).slice(0, MAX_EQUIPPED);
+          }
+        });
+      }
+      if (typeof s.itemSel === 'string' && RA.ITEMS.some(function (it) { return it.id === s.itemSel; })) state.itemSel = s.itemSel;
+      state.itemAllOpen = !!s.itemAllOpen;
       state.zoom = !!s.zoom;
       if (s.tab === 'hanbok' || s.tab === 'swords') state.tab = s.tab;
     } catch (e) {}
@@ -159,6 +197,195 @@
   function charThumbSrc(c, o) {
     if (o.id === 'vol1') return 'assets/characters/' + c.id + '_thumb.webp';
     return 'assets/characters/outfits/' + c.id + '_' + o.id + '_thumb.webp';
+  }
+
+  /* ── Royal items (Modern Hanbok Vol.1 · 24 clickable icons) ── */
+  function itemById(id) { return RA.ITEMS.filter(function (it) { return it.id === id; })[0] || null; }
+  function equippedFor(c) { return state.equipped[c.id] || (state.equipped[c.id] = []); }
+  function itemName(it) { return L(it.nameEn, it.nameKr); }
+  function itemAura(it) { var g = gradeOf(it.rarity); return g.rgb || [232, 205, 138]; }
+  function slotLabel(slot) { return state.lang === 'ko' ? (SLOT_KR[slot] || slot) : (RA.ITEM_SLOTS[slot] || slot); }
+  function statTotalOf(it) { var t = 0; RA.CHAR_STATS.forEach(function (s) { t += it.stats[s.key] || 0; }); return t; }
+
+  function buildItemGrids() {
+    var heroHost = $('itemGrid'), allHost = $('itemGridAll');
+    if (!heroHost || !allHost) return;
+    heroHost.innerHTML = ''; allHost.innerHTML = '';
+    var ordered = RA.HERO_ITEMS.map(itemById).filter(Boolean).concat(RA.ITEMS.filter(function (it) { return RA.HERO_ITEMS.indexOf(it.id) < 0; }));
+    ordered.forEach(function (it) {
+      var isHero = RA.HERO_ITEMS.indexOf(it.id) >= 0;
+      var g = gradeOf(it.rarity);
+      var b = document.createElement('button');
+      b.type = 'button';
+      b.className = 'item-tile';
+      b.dataset.item = it.id;
+      b.dataset.rarity = it.rarity;
+      b.setAttribute('aria-pressed', 'false');
+      b.style.setProperty('--grade', g.color);
+      b.title = itemName(it) + ' — ' + L(it.loreEn, it.loreKr);
+      b.innerHTML =
+        '<span class="it-frame"><img src="' + it.icon + '" alt="' + itemName(it) + '" loading="lazy"><span class="it-check" aria-hidden="true">✓</span></span>' +
+        '<span class="it-name">' + itemName(it) + '</span>' +
+        '<span class="it-slot">' + slotLabel(it.slot) + '</span>';
+      b.addEventListener('click', function () { toggleItem(it.id); });
+      (isHero ? heroHost : allHost).appendChild(b);
+    });
+    allHost.hidden = !state.itemAllOpen;
+    var mb = $('itemMoreBtn');
+    if (mb) {
+      mb.setAttribute('aria-expanded', state.itemAllOpen ? 'true' : 'false');
+      mb.textContent = state.itemAllOpen ? T('itemLess') : T('itemMore');
+    }
+  }
+
+  function paintItemTiles() {
+    var eq = equippedFor(character());
+    qsa('.item-tile').forEach(function (t) {
+      var on = eq.indexOf(t.dataset.item) >= 0;
+      t.classList.toggle('is-active', on);
+      t.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+  }
+
+  function refreshItemPanel() {
+    var block = $('itemBlock'); if (!block) return;
+    var c = character(), eq = equippedFor(c);
+    var it = state.itemSel ? itemById(state.itemSel) : null;
+    if (!it && eq.length) it = itemById(eq[eq.length - 1]);
+    $('itemEquippedName').textContent = T('itemEquippedFmt').replace('{n}', eq.length).replace('{max}', MAX_EQUIPPED);
+    var chips = $('equippedChips'); chips.innerHTML = '';
+    eq.forEach(function (id) {
+      var e = itemById(id); if (!e) return;
+      var ch = document.createElement('button');
+      ch.type = 'button'; ch.className = 'eq-chip'; ch.dataset.item = id;
+      ch.title = L('Remove ', '벗기 ') + itemName(e);
+      ch.innerHTML = '<img src="' + e.icon + '" alt=""><span>' + itemName(e) + '</span><span class="x" aria-hidden="true">✕</span>';
+      ch.addEventListener('click', function () { toggleItem(id); });
+      chips.appendChild(ch);
+    });
+    if (!it) {
+      block.classList.add('is-empty');
+      block.dataset.item = ''; block.dataset.equipped = eq.join(',');
+      block.style.setProperty('--grade', '#8f97ad');
+      $('itemDetailName').textContent = T('itemNoneName');
+      $('itemDetailSub').textContent = '';
+      $('itemDetailLore').textContent = T('itemNoneDesc');
+      $('itemDetailTip').textContent = '';
+      $('itemDetailStats').innerHTML = '';
+      $('itemWornLine').textContent = ''; $('itemWornLine').classList.remove('is-worn');
+      return;
+    }
+    var g = gradeOf(it.rarity);
+    var worn = eq.indexOf(it.id) >= 0;
+    block.classList.remove('is-empty');
+    block.dataset.item = it.id; block.dataset.equipped = eq.join(',');
+    block.style.setProperty('--grade', g.color);
+    if ($('itemDetailIcon').getAttribute('src') !== it.icon) $('itemDetailIcon').src = it.icon;
+    $('itemDetailIcon').alt = itemName(it);
+    $('itemDetailGrade').textContent = g.en + ' · ' + g.kr;
+    $('itemDetailGrade').style.setProperty('--grade', g.color);
+    $('itemDetailSlot').textContent = slotLabel(it.slot);
+    $('itemDetailName').textContent = itemName(it);
+    $('itemDetailSub').textContent = L(it.nameKr, it.nameEn) + ' · ' + it.rarity + ' · ' + slotLabel(it.slot);
+    $('itemDetailLore').textContent = L(it.loreEn, it.loreKr);
+    $('itemDetailTip').textContent = '✦ ' + L(it.tooltipEn, it.tooltipKr);
+    var sc = $('itemDetailStats'); sc.innerHTML = '';
+    RA.CHAR_STATS.forEach(function (st) {
+      var v = it.stats[st.key] || 0;
+      if (!v) return;
+      var sp = document.createElement('span');
+      sp.className = 'isc'; sp.dataset.stat = st.key;
+      sp.innerHTML = '<b>+' + v + '</b>' + L(st.labelEn, st.label);
+      sc.appendChild(sp);
+    });
+    var wl = $('itemWornLine');
+    wl.classList.toggle('is-worn', worn);
+    wl.textContent = (worn ? T('itemWornFmt') : T('itemNotWornFmt')).replace('{n}', charName(c));
+  }
+
+  function renderCharItemMount(justId) {
+    var host = $('charItemMount'); if (!host) return;
+    host.innerHTML = '';
+    var eq = equippedFor(character());
+    eq.forEach(function (id) {
+      var it = itemById(id); if (!it) return;
+      var sp = document.createElement('span');
+      sp.className = 'char-item-chip' + (id === justId ? ' just' : '');
+      sp.dataset.item = id;
+      sp.style.setProperty('--grade', gradeOf(it.rarity).color);
+      sp.innerHTML = '<img src="' + it.icon + '" alt="">';
+      host.appendChild(sp);
+    });
+    var frame = $('charFrame');
+    frame.dataset.equipped = String(eq.length);
+    frame.dataset.item = justId || (eq.length ? eq[eq.length - 1] : '');
+  }
+
+  var stageCaptionTimer = null;
+  function announceStageCaption(text) {
+    var pill = $('charCaption');
+    pill.textContent = text;
+    pill.classList.remove('celebrate'); void pill.offsetWidth; pill.classList.add('celebrate');
+    if (stageCaptionTimer) clearTimeout(stageCaptionTimer);
+    stageCaptionTimer = setTimeout(function () {
+      var p2 = $('charCaption');
+      p2.textContent = captionFor(character(), state.expr);
+      p2.classList.toggle('is-smile', state.expr === 'smile');
+    }, 2000);
+  }
+
+  function toggleItem(id) {
+    var it = itemById(id); if (!it) return;
+    var c = character(), eq = equippedFor(c);
+    var idx = eq.indexOf(id);
+    var adding = idx < 0;
+    if (adding) {
+      if (eq.length >= MAX_EQUIPPED) eq.shift();
+      eq.push(id);
+    } else {
+      eq.splice(idx, 1);
+    }
+    state.itemSel = id;
+    var g = gradeOf(it.rarity);
+    var aura = itemAura(it);
+
+    paintItemTiles();
+    refreshItemPanel();
+    refreshChar();
+    applyCharPalette();
+    renderCharItemMount(adding ? id : null);
+
+    var tile = document.querySelector('.item-tile[data-item="' + id + '"]');
+    if (tile) { tile.classList.remove('just'); void tile.offsetWidth; tile.classList.add('just'); }
+    var ico = $('itemDetailIco');
+    if (ico) { ico.classList.remove('just'); void ico.offsetWidth; ico.classList.add('just'); }
+    qsa('.char-stat-row', $('cStats')).forEach(function (li) {
+      if ((it.stats[li.dataset.cstat] || 0) !== 0) { li.classList.remove('bump'); void li.offsetWidth; li.classList.add('bump'); }
+    });
+
+    if (adding) {
+      RA.sfx.equip();
+      charFront.burst(30, { rgb: aura, type: c.gender === 'f' ? 'petal' : 'spark' });
+      charAmbient.burst(20, { rgb: aura });
+      pulse($('charFrame'), 'flash-soft');
+      var sweep = $('outfitSweep');
+      if (sweep) { sweep.classList.remove('go'); void sweep.offsetWidth; sweep.classList.add('go'); }
+      var burst = $('itemBurst');
+      if (burst) {
+        $('itemBurstImg').src = it.icon;
+        burst.style.setProperty('--grade', g.color);
+        $('charFrame').style.setProperty('--grade', g.color);
+        burst.classList.remove('go'); void burst.offsetWidth; burst.classList.add('go');
+      }
+      charTT.spin(1, 1000);
+      announceStageCaption(itemName(it) + '  +' + statTotalOf(it));
+    } else {
+      RA.sfx.select();
+      charFront.burst(10, { rgb: aura, type: c.gender === 'f' ? 'petal' : 'spark' });
+      charAmbient.burst(8, { rgb: aura });
+      announceStageCaption(L('Removed · ', '벗음 · ') + itemName(it));
+    }
+    save();
   }
 
   /* ── Turntable (3D rotate: click-spin, drag, idle sway) ── */
@@ -435,6 +662,7 @@
     if (nor.id === 'none') {
       mount.classList.add('is-hidden');
       mount.classList.remove('is-on');
+      if (!img.getAttribute('src')) img.src = 'assets/norigae/norigae_royal_256.webp';
     } else {
       mount.classList.remove('is-hidden');
       if (img.getAttribute('src') !== nor.icon) img.src = nor.icon;
@@ -651,6 +879,7 @@
       li.innerHTML =
         '<span class="sr-label">' + L(st.labelEn, st.label) + '<small>' + st.en + '</small></span>' +
         '<span class="sr-bar"><i></i></span>' +
+        '<span class="sr-item zero">0</span>' +
         '<span class="sr-total">0</span>';
       host.appendChild(li);
     });
@@ -715,12 +944,30 @@
     $('charGrade').style.setProperty('--grade', g.color);
     $('charFrame').style.setProperty('--grade', g.color);
 
-    qsa('.char-stat-row', $('cStats')).forEach(function (li) {
-      var key = li.dataset.cstat, v = c.stats[key];
-      li.querySelector('.sr-bar i').style.width = v + '%';
-      li.querySelector('.sr-total').textContent = v;
-      li.classList.toggle('is-top', v >= 90);
+    var eq = equippedFor(c);
+    var bonus = {}, btot = 0;
+    RA.CHAR_STATS.forEach(function (st) { bonus[st.key] = 0; });
+    eq.forEach(function (id) {
+      var it2 = itemById(id); if (!it2) return;
+      RA.CHAR_STATS.forEach(function (st) { bonus[st.key] += (it2.stats[st.key] || 0); });
     });
+    RA.CHAR_STATS.forEach(function (st) { btot += bonus[st.key]; });
+    qsa('.char-stat-row', $('cStats')).forEach(function (li) {
+      var key = li.dataset.cstat, v = c.stats[key], b = bonus[key] || 0, tot = v + b;
+      li.querySelector('.sr-bar i').style.width = Math.min(100, tot) + '%';
+      li.querySelector('.sr-total').textContent = tot;
+      var chip = li.querySelector('.sr-item');
+      if (chip) { chip.textContent = b ? '+' + b : '0'; chip.classList.toggle('zero', !b); }
+      li.classList.toggle('is-top', tot >= 90);
+      li.classList.toggle('has-item', b > 0);
+      li.classList.toggle('is-over', tot > 100);
+    });
+    var isum = $('cItemSum');
+    if (isum) {
+      isum.innerHTML = eq.length
+        ? T('itemSumFmt').replace('{tot}', btot).replace('{n}', eq.length).replace('{name}', charName(c))
+        : T('itemSumNone');
+    }
 
     paintCharRosterActive();
 
@@ -770,7 +1017,9 @@
   }
   function charPaletteMode() { return character().gender === 'f' ? 'petals' : 'spark'; }
   function applyCharPalette() {
-    var aura = charAuraRgb();
+    var eq = equippedFor(character());
+    var lastItem = eq.length ? itemById(eq[eq.length - 1]) : null;
+    var aura = lastItem ? itemAura(lastItem) : charAuraRgb();
     var mode = charPaletteMode();
     $('charFrame').style.setProperty('--aura', aura.join(','));
     charAmbient.setPalette({ rgb: aura, mode: mode === 'petals' ? 'petals' : 'dust' });
@@ -793,6 +1042,9 @@
     applyCharImages();
     refreshChar();
     applyCharPalette();
+    paintItemTiles();
+    refreshItemPanel();
+    renderCharItemMount();
 
     if (opts.silent) { save(); return; }
 
@@ -833,17 +1085,7 @@
     el.classList.remove('outfit-swap'); void el.offsetWidth; el.classList.add('outfit-swap');
 
     // the stage pill announces the outfit name for a moment, then returns to the expression caption
-    var pill = $('charCaption');
-    pill.textContent = L(o.nameEn, o.nameKr);
-    pill.classList.remove('celebrate'); void pill.offsetWidth; pill.classList.add('celebrate');
-    if (outfitCaptionTimer) clearTimeout(outfitCaptionTimer);
-    outfitCaptionTimer = setTimeout(function () {
-      if (state.charId === c.id && currentOutfit().id === oid) {
-        var pill2 = $('charCaption');
-        pill2.textContent = captionFor(character(), state.expr);
-        pill2.classList.toggle('is-smile', state.expr === 'smile');
-      }
-    }, 2000);
+    announceStageCaption(L(o.nameEn, o.nameKr));
     save();
   }
 
@@ -889,7 +1131,7 @@
   /* ── Tabs & global chrome ─────────────────────────────── */
   function updateBuyLinks() {
     var isSwords = state.tab === 'swords';
-    var url = isSwords ? RA.SWORDS_ITCH_URL : RA.ITCH_URL;
+    var url = isSwords ? RA.SWORDS_ITCH_URL : RA.GUMROAD_BUY_URL;
     var tb = $('topBuy'), mb = $('mobileBuyLink');
     if (tb) { tb.href = url; tb.textContent = T(isSwords ? 'topBuySwords' : 'topBuyHanbok'); }
     if (mb) { mb.href = url; mb.textContent = T(isSwords ? 'mobileBuySwords' : 'mobileBuyHanbok'); }
@@ -940,6 +1182,10 @@
     buildCharStats();
     buildOutfitGrid();
     refreshChar();
+    buildItemGrids();
+    paintItemTiles();
+    refreshItemPanel();
+    renderCharItemMount();
     paintSound();
     updateBuyLinks();
     save();
@@ -977,6 +1223,7 @@
     buildCharRoster();
     buildCharStats();
     buildOutfitGrid();
+    buildItemGrids();
 
     swordAmbient = new RA.AmbientFX($('ambientCanvas'));
     charAmbient = new RA.AmbientFX($('charAmbientCanvas'));
@@ -1001,6 +1248,10 @@
     selectSword(state.swordId, { silent: true });
     applyCharImages();
     refreshChar();
+    paintItemTiles();
+    refreshItemPanel();
+    renderCharItemMount();
+    applyCharPalette();
 
     // events — swords
     $('slashBtn').addEventListener('click', slash);
@@ -1015,6 +1266,13 @@
     $('charSpinBtn').addEventListener('click', function () { charTT.spin(2); RA.sfx.select(); });
     qsa('#exprSwitch button').forEach(function (b) {
       b.addEventListener('click', function () { setExpr(b.dataset.expr); });
+    });
+    $('itemMoreBtn').addEventListener('click', function () {
+      state.itemAllOpen = !state.itemAllOpen;
+      $('itemGridAll').hidden = !state.itemAllOpen;
+      this.setAttribute('aria-expanded', state.itemAllOpen ? 'true' : 'false');
+      this.textContent = state.itemAllOpen ? T('itemLess') : T('itemMore');
+      save();
     });
 
     // tabs
@@ -1049,8 +1307,9 @@
       }, 350);
     }
 
-    // preload every asset (swords, characters, outfits) so swaps are instant
+    // preload every asset (swords, characters, outfits, items) so swaps are instant
     RA.SWORDS.forEach(function (s) { var i = new Image(); i.src = s.img; });
+    RA.ITEMS.forEach(function (it) { var i = new Image(); i.src = it.icon; });
     RA.CHARACTERS.forEach(function (c) {
       var o = outfitById(c, state.outfits[c.id]);
       var srcs = ['neutral', 'smile', 'determined'].map(function (e) { return charImgSrc(c, o, e); });

@@ -185,7 +185,7 @@
     <div class="view-head">
       <p class="eyebrow" data-i18n="hanbokEyebrow">VOL. I — MODERN HANBOK · ROYAL FUSION</p>
       <h1><span data-i18n-html="hanbokH1">The Hanbok <em>Collection</em></span> <span class="h1-en" data-i18n="hanbokH1Sub">ROYAL COURT EDITION</span></h1>
-      <p class="lede" data-i18n-html="hanbokLede">Tap a model to <b>spin 360°</b> and <b>zoom in close</b>. Switch expressions, then <b>change outfits</b> and watch the hanbok transform live on stage.</p>
+      <p class="lede" data-i18n-html="hanbokLede">Tap a model to <b>spin 360°</b> and <b>zoom in close</b>. Switch expressions, <b>change outfits</b>, then <b>tap any royal item</b> — it spins on, your model wears it, and stats update live.</p>
     </div>
 
     <div class="armory hanbok-layout">
@@ -211,6 +211,8 @@
               <div class="stage-shadow" aria-hidden="true"></div>
             </div>
 
+            <div class="char-item-mount" id="charItemMount" aria-hidden="true"></div>
+            <div class="item-burst" id="itemBurst" aria-hidden="true"><img id="itemBurstImg" src="assets/items/dang_ui_256.webp" alt=""></div>
             <canvas id="charBurstCanvas" class="fx-layer slash" aria-hidden="true"></canvas>
             <div class="outfit-sweep" id="outfitSweep" aria-hidden="true"></div>
             <div class="flash-layer soft" id="charFlash" aria-hidden="true"></div>
@@ -229,6 +231,16 @@
           <button id="zoomBtn" class="btn-ghost" type="button">⊕ Close-up</button>
           <button id="charSpinBtn" class="btn-ghost" type="button" data-i18n="charSpinBtn">⟳ 360° Spin</button>
         </div>
+
+        <section class="item-tray" id="itemTray" aria-label="Royal item slots — tap to try on">
+          <div class="item-tray-head">
+            <h3><span data-i18n="itemTrayTitle">Royal Items</span> <span class="h3-sub" data-i18n="itemTraySub">TAP TO TRY ON</span></h3>
+            <span class="item-tray-hint" data-i18n="itemTrayHint">Tap any item — it spins on, your model wears it, and stats update live.</span>
+          </div>
+          <div class="item-grid" id="itemGrid" role="group" aria-label="Modern Hanbok Vol.1 signature items"></div>
+          <div class="item-grid item-grid-all" id="itemGridAll" role="group" aria-label="All 24 item icons" hidden></div>
+          <button type="button" class="item-more-btn" id="itemMoreBtn" aria-expanded="false" aria-controls="itemGridAll" data-i18n="itemMore">+ Show all 24 icons</button>
+        </section>
       </section>
 
       <aside class="detail" id="charDetail" aria-label="Hanbok model details">
@@ -259,17 +271,53 @@
           </div>
           <div class="outfit-grid" id="outfitGrid" role="radiogroup" aria-label="Try on hanbok outfits"></div>
           <p class="outfit-desc" id="cOutfitDesc"></p>
-          <a id="outfitBuy" class="btn-buy-pack" href="https://ivystudio.itch.io/modern-hanbok-royal-fusion-vol-1" target="_blank" rel="noopener">
+          <a id="outfitBuy" class="btn-buy-pack" href="https://krypton756.gumroad.com/l/modern-hanbok-royal-fusion-vol-1?wanted=true" target="_blank" rel="noopener">
             <span class="buy-ico" aria-hidden="true">
               <svg viewBox="0 0 24 24"><path d="M12 3v11m0 0l-4-4m4 4l4-4M4 17v2a2 2 0 002 2h12a2 2 0 002-2v-2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
             </span>
-            <span class="buy-text"><b data-i18n="outfitBuyTitle">Buy Pack — $7.99</b><small data-i18n="outfitBuySub">Unlock every outfit, expression &amp; asset · instant download ↗</small></span>
+            <span class="buy-text"><b data-i18n="outfitBuyTitle">Buy on Gumroad — $7.99</b><small data-i18n="outfitBuySub">One click · unlock every outfit, item, expression &amp; asset · instant download ↗</small></span>
           </a>
+          <a id="outfitItch" class="btn-ink" href="https://ivystudio.itch.io/modern-hanbok-royal-fusion-vol-1" target="_blank" rel="noopener" data-i18n="outfitItch">or buy on itch.io — $7.99 ↗</a>
+        </section>
+
+        <section class="panel item-block is-empty" id="itemBlock" aria-label="Equipped item" data-item="" data-equipped="">
+          <div class="block-head">
+            <h3><span data-i18n="itemTitle">Royal Item</span> <span class="h3-sub" data-i18n="itemSub">TRY ON ITEM</span></h3>
+            <span class="equipped-name" id="itemEquippedName">0 / 6 equipped</span>
+          </div>
+          <div class="item-detail">
+            <div class="item-detail-ico" id="itemDetailIco">
+              <img id="itemDetailIcon" src="assets/items/dang_ui_256.webp" alt="">
+            </div>
+            <div class="item-detail-body">
+              <div class="item-detail-top">
+                <span class="grade-chip" id="itemDetailGrade">ROYAL · 로열</span>
+                <span class="item-slot-tag" id="itemDetailSlot">Top</span>
+              </div>
+              <strong class="item-detail-name" id="itemDetailName">No item equipped</strong>
+              <span class="item-detail-sub" id="itemDetailSub"></span>
+            </div>
+          </div>
+          <p class="item-lore" id="itemDetailLore"></p>
+          <p class="item-tip" id="itemDetailTip"></p>
+          <div class="item-stat-chips" id="itemDetailStats"></div>
+          <div class="item-worn-line" id="itemWornLine"></div>
+          <div class="equipped-chips" id="equippedChips"></div>
+          <div class="item-buy-row">
+            <a id="itemBuyGumroad" class="btn-buy-pack item-buy-gumroad" href="https://krypton756.gumroad.com/l/modern-hanbok-royal-fusion-vol-1?wanted=true" target="_blank" rel="noopener">
+              <span class="buy-ico" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M12 3v11m0 0l-4-4m4 4l4-4M4 17v2a2 2 0 002 2h12a2 2 0 002-2v-2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+              <span class="buy-text"><b data-i18n="itemBuyTitle">Get all 24 items — Gumroad $7.99</b><small data-i18n="itemBuySub">One click · 24 icons + 6 outfits + 180+ files · instant download ↗</small></span>
+            </a>
+            <a id="itemBuyItch" class="btn-ink" href="https://ivystudio.itch.io/modern-hanbok-royal-fusion-vol-1" target="_blank" rel="noopener" data-i18n="itemBuyItch">or buy on itch.io — $7.99 ↗</a>
+          </div>
         </section>
 
         <section class="panel stats-block" aria-label="Character stats">
-          <div class="block-head"><h3><span data-i18n="statsTitle">Stats</span> <span class="h3-sub" data-i18n="statsSub">STATS</span></h3><span class="legend"><i class="lg lg-base"></i>0–100</span></div>
+          <div class="block-head"><h3><span data-i18n="statsTitle">Stats</span> <span class="h3-sub" data-i18n="statsSub">STATS</span></h3><span class="legend"><i class="lg lg-base"></i>0–100<i class="lg lg-item"></i><span data-i18n="legendItem">Items</span></span></div>
           <ul class="stat-list char-stat-list" id="cStats"></ul>
+          <div class="item-sum" id="cItemSum"></div>
         </section>
 
         <a id="itchLink" class="btn-itch" href="https://ivystudio.itch.io/modern-hanbok-royal-fusion-vol-1" target="_blank" rel="noopener">

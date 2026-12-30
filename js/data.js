@@ -378,11 +378,188 @@ RA.OUTFITS = {
 RA.DEFAULT_OUTFIT = { seoyeon: 'royallong', hana: 'vol1', jaehyun: 'vol1', minjun: 'vol1' };
 
 RA.ITCH_URL = 'https://ivystudio.itch.io/modern-hanbok-royal-fusion-vol-1';
+RA.GUMROAD_URL = 'https://krypton756.gumroad.com/l/modern-hanbok-royal-fusion-vol-1';
+RA.GUMROAD_BUY_URL = 'https://krypton756.gumroad.com/l/modern-hanbok-royal-fusion-vol-1?wanted=true';
 RA.ITCH_FREE_URL = 'https://ivystudio.itch.io/modern-hanbok-royal-fusion-free-sampler';
 RA.ITCH_STORE_URL = 'https://ivystudio.itch.io/';
 RA.SWORDS_ITCH_URL = 'https://ivystudio.itch.io/joseon-royal-armory-swords-norigae-vol-1';
 RA.SWORDS_FREE_URL = 'https://ivystudio.itch.io/joseon-royal-armory-free-sampler';
 RA.PRICE = '$7.99';
+
+
+/* ── Modern Hanbok Vol.1 — 24 inventory / UI item icons (+stats preset) ── */
+RA.HERO_ITEMS = ['dang_ui', 'norigae', 'gat', 'hwagwan', 'hanbok_bag', 'kkotsin'];
+RA.ITEM_SLOTS = {"top": "Top", "bottom": "Bottom", "outerwear": "Outerwear", "headwear": "Headwear", "footwear": "Footwear", "sash": "Sash", "charm": "Charm", "hairpin": "Hairpin", "ribbon": "Ribbon", "handheld": "Handheld", "gadget": "Gadget", "ring": "Ring", "bag": "Bag", "earring": "Earring"};  // slot key -> EN label (KR in I18N)
+RA.ITEMS = [
+  {
+    id: "dang_ui", nameEn: "Dang-ui Jacket", nameKr: "당의", slot: "top", rarity: "Royal",
+    stats: { hp: 15, atk: 0, def: 4, spd: 0, charm: 8, luck: 0, wisdom: 5 },
+    loreEn: "An ivory court jacket whose gold phoenix medallion is said to warm any room it enters.", loreKr: "금박 봉황 흉배가 달린 아이보리빛 궁중 저고리. 그 옷이 머문 방은 언제나 따뜻해진다고 한다.",
+    tooltipEn: "Royal attire of the crimson court. Wearing it steadies the mind and turns heads.", tooltipKr: "크림슨 궁의 왕실 예복. 입으면 마음이 안정되고 시선을 사로잡는다.",
+    icon: "assets/items/dang_ui_256.webp"
+  },
+  {
+    id: "jeogori", nameEn: "Jeogori", nameKr: "저고리", slot: "top", rarity: "Common",
+    stats: { hp: 5, atk: 0, def: 0, spd: 2, charm: 3, luck: 0, wisdom: 0 },
+    loreEn: "The everyday upper garment of the modern hanbok — light, neat and quietly elegant.", loreKr: "현대 한복의 일상 윗옷 — 가볍고 단정하며 은근히 우아하다.",
+    tooltipEn: "A clean, comfortable jacket. Small charm and stamina bonus for any outing.", tooltipKr: "깔끔하고 편안한 저고리. 어디에 나가도 작은 매력과 활력 보너스.",
+    icon: "assets/items/jeogori_256.webp"
+  },
+  {
+    id: "chima", nameEn: "Chima Skirt", nameKr: "치마", slot: "bottom", rarity: "Rare",
+    stats: { hp: 0, atk: 0, def: 4, spd: 1, charm: 4, luck: 0, wisdom: 0 },
+    loreEn: "A pleated crimson skirt with a peony-embroidered hem that sways like a palace bell.", loreKr: "모란 자수가 놓인 밑단이 궁궐 종소리처럼 흔들리는 주름 크림슨 치마.",
+    tooltipEn: "High-waisted royal-fusion skirt. Balanced protection and presence.", tooltipKr: "높은 허리의 로열 퓨전 치마. 방어와 존재감이 균형 잡혀 있다.",
+    icon: "assets/items/chima_256.webp"
+  },
+  {
+    id: "baji", nameEn: "Baji Trousers", nameKr: "바지", slot: "bottom", rarity: "Common",
+    stats: { hp: 8, atk: 1, def: 0, spd: 3, charm: 0, luck: 0, wisdom: 0 },
+    loreEn: "Deep-navy silk trousers tied with a gold drawstring — made for walking, running, and leaping.", loreKr: "금색 허리끈으로 묶은 짙은 남색 비단 바지 — 걷고 달리고 뛰기에 알맞다.",
+    tooltipEn: "Practical trousers. Light movement bonus with a little extra endurance.", tooltipKr: "실용적인 바지. 가벼운 이동 보너스와 약간의 지구력.",
+    icon: "assets/items/baji_256.webp"
+  },
+  {
+    id: "durumagi", nameEn: "Durumagi Coat", nameKr: "두루마기", slot: "outerwear", rarity: "Epic",
+    stats: { hp: 20, atk: 3, def: 7, spd: 0, charm: 0, luck: 0, wisdom: 4 },
+    loreEn: "A midnight-blue overcoat stitched with a coiling gold dragon — noble, formal and quietly dangerous.", loreKr: "금빛 용이 감겨 오르는 자수를 놓은 미드나잇 블루 겉옷 — 고귀하고 격식 있으며 은근히 위험하다.",
+    tooltipEn: "Heavy royal coat. Strong defence and a measure of wisdom and attack.", tooltipKr: "묵직한 왕실 겉옷. 강한 방어와 함께 지혜와 공격력이 오른다.",
+    icon: "assets/items/durumagi_256.webp"
+  },
+  {
+    id: "wonsam", nameEn: "Wonsam Robe", nameKr: "원삼", slot: "outerwear", rarity: "Royal",
+    stats: { hp: 25, atk: 0, def: 9, spd: 0, charm: 7, luck: 0, wisdom: 4 },
+    loreEn: "The ceremonial robe of queens: crimson silk, phoenix embroidery and striped sleeves of many colours.", loreKr: "왕비의 예복: 크림슨 비단, 봉황 자수, 오색 띠 소매.",
+    tooltipEn: "Ceremonial royal robe. The highest defensive and charisma bonus in the pack.", tooltipKr: "궁중 예복. 팩에서 가장 높은 방어와 매력 보너스.",
+    icon: "assets/items/wonsam_256.webp"
+  },
+  {
+    id: "jokduri", nameEn: "Jokduri Crown", nameKr: "족두리", slot: "headwear", rarity: "Epic",
+    stats: { hp: 0, atk: 0, def: 0, spd: 0, charm: 6, luck: 3, wisdom: 3 },
+    loreEn: "A bridal crown glittering with pearls and jade — every jewel a promise kept.", loreKr: "진주와 옥으로 반짝이는 혼례 관 — 모든 보석이 지켜진 약속이다.",
+    tooltipEn: "Ornate royal headdress. Raises charm and a touch of luck and wisdom.", tooltipKr: "신부의 족두리. 매력과 행운, 지혜가 고르게 오른다.",
+    icon: "assets/items/jokduri_256.webp"
+  },
+  {
+    id: "hwagwan", nameEn: "Hwagwan Crown", nameKr: "화관", slot: "headwear", rarity: "Rare",
+    stats: { hp: 0, atk: 0, def: 0, spd: 0, charm: 5, luck: 2, wisdom: 0 },
+    loreEn: "A crown of silk flowers that blooms even in lamplight.", loreKr: "등불 아래서도 피어나는 비단 꽃관.",
+    tooltipEn: "Floral court crown. A simple, cheerful boost to charm and luck.", tooltipKr: "비단 꽃으로 장식한 화관. 매력과 행운을 올려준다.",
+    icon: "assets/items/hwagwan_256.webp"
+  },
+  {
+    id: "gat", nameEn: "Gat Hat", nameKr: "갓", slot: "headwear", rarity: "Epic",
+    stats: { hp: 0, atk: 0, def: 2, spd: 0, charm: 3, luck: 0, wisdom: 5 },
+    loreEn: "Black horsetail gauze and a string of jade beads — the mark of a gentleman scholar.", loreKr: "말총 베와 옥 구슬 갓끈 — 선비의 품격.",
+    tooltipEn: "Traditional noble hat. The classic choice for wisdom-focused builds.", tooltipKr: "흑립 갓. 방어와 지혜, 약간의 매력을 더한다.",
+    icon: "assets/items/gat_256.webp"
+  },
+  {
+    id: "kkotsin", nameEn: "Kkotsin Shoes", nameKr: "꽃신", slot: "footwear", rarity: "Rare",
+    stats: { hp: 0, atk: 0, def: 0, spd: 4, charm: 3, luck: 1, wisdom: 0 },
+    loreEn: "Embroidered flower shoes that seem to leave petals where they step.", loreKr: "발걸음마다 꽃잎이 떨어질 듯한 자수 꽃신.",
+    tooltipEn: "Embroidered silk shoes. Light, fast, and charming.", tooltipKr: "자수 꽃신. 이동속도와 매력, 행운이 오른다.",
+    icon: "assets/items/kkotsin_256.webp"
+  },
+  {
+    id: "beoseon", nameEn: "Beoseon Socks", nameKr: "버선", slot: "footwear", rarity: "Common",
+    stats: { hp: 4, atk: 0, def: 0, spd: 1, charm: 0, luck: 1, wisdom: 0 },
+    loreEn: "Soft ivory socks with a gold ankle band — a small comfort in a long day.", loreKr: "금빛 발목 띠를 두른 부드러운 아이보리 버선 — 긴 하루의 작은 위안.",
+    tooltipEn: "Traditional socks. Minor endurance and luck bonus.", tooltipKr: "버선. 체력과 이동속도, 행운이 조금 오른다.",
+    icon: "assets/items/beoseon_256.webp"
+  },
+  {
+    id: "sejodae", nameEn: "Sejodae Sash", nameKr: "세조대", slot: "sash", rarity: "Rare",
+    stats: { hp: 0, atk: 2, def: 2, spd: 0, charm: 3, luck: 0, wisdom: 0 },
+    loreEn: "A crimson sash with a gold medallion buckle that cinches both waist and resolve.", loreKr: "금빛 원형 장식 버클의 크림슨 허리띠 — 허리와 결의를 함께 조인다.",
+    tooltipEn: "Royal belt. A little attack, defence and charm for any adventurer.", tooltipKr: "세조대. 공격력과 방어력, 매력을 올린다.",
+    icon: "assets/items/sejodae_256.webp"
+  },
+  {
+    id: "norigae", nameEn: "Norigae Pendant", nameKr: "노리개", slot: "charm", rarity: "Epic",
+    stats: { hp: 0, atk: 0, def: 0, spd: 0, charm: 7, luck: 5, wisdom: 2 },
+    loreEn: "A knot of gold filigree, jade and silk tassels — a wish tied neatly at the waist.", loreKr: "금실 세공 매듭, 옥, 비단 술 — 허리춤에 단정히 묶어 둔 소원.",
+    tooltipEn: "Jeweled waist pendant. Strong charm and luck bonus.", tooltipKr: "노리개. 매력과 행운, 지혜가 오른다.",
+    icon: "assets/items/norigae_256.webp"
+  },
+  {
+    id: "binyeo", nameEn: "Binyeo Hairpin", nameKr: "비녀", slot: "hairpin", rarity: "Rare",
+    stats: { hp: 0, atk: 0, def: 0, spd: 0, charm: 3, luck: 0, wisdom: 4 },
+    loreEn: "A golden dragon-headed hairpin whose eyes are set with jade.", loreKr: "옥으로 눈을 박은 금빛 용머리 비녀.",
+    tooltipEn: "Hairpin. Sharpens wisdom with a note of charm.", tooltipKr: "용머리 비녀. 매력과 지혜를 올려준다.",
+    icon: "assets/items/binyeo_256.webp"
+  },
+  {
+    id: "cheopji", nameEn: "Cheopji Tiara Pin", nameKr: "첩지", slot: "hairpin", rarity: "Epic",
+    stats: { hp: 0, atk: 0, def: 0, spd: 0, charm: 5, luck: 2, wisdom: 4 },
+    loreEn: "A gold flower tiara with fine bead chains that chime softly in the wind.", loreKr: "바람에 가만히 소리 내는 고운 구슬 사슬의 금빛 꽃 첩지.",
+    tooltipEn: "Court tiara pin. Balanced charm and wisdom with a little luck.", tooltipKr: "첩지. 매력과 행운, 지혜가 오른다.",
+    icon: "assets/items/cheopji_256.webp"
+  },
+  {
+    id: "dwikkoji", nameEn: "Dwikkoji Hairpin", nameKr: "뒤꽂이", slot: "hairpin", rarity: "Common",
+    stats: { hp: 0, atk: 0, def: 0, spd: 0, charm: 3, luck: 0, wisdom: 1 },
+    loreEn: "A small peacock-feather pin with a jade drop — modest, but never plain.", loreKr: "옥 방울이 달린 작은 공작 깃 비녀 — 수수하지만 결코 평범하지 않다.",
+    tooltipEn: "Small ornament pin. Light charm and wisdom bonus.", tooltipKr: "뒤꽂이. 매력과 지혜가 조금 오른다.",
+    icon: "assets/items/dwikkoji_256.webp"
+  },
+  {
+    id: "daenggi", nameEn: "Daenggi Ribbon", nameKr: "댕기", slot: "ribbon", rarity: "Common",
+    stats: { hp: 0, atk: 0, def: 0, spd: 2, charm: 2, luck: 0, wisdom: 0 },
+    loreEn: "A crimson ribbon embroidered in gold that trails behind every step.", loreKr: "걸음마다 뒤를 따라 흐르는 금사 자수 크림슨 댕기.",
+    tooltipEn: "Silk hair ribbon. A small charm and movement bonus.", tooltipKr: "댕기. 이동속도와 매력이 조금 오른다.",
+    icon: "assets/items/daenggi_256.webp"
+  },
+  {
+    id: "fan", nameEn: "Folding Fan", nameKr: "부채", slot: "handheld", rarity: "Rare",
+    stats: { hp: 0, atk: 0, def: 0, spd: 0, charm: 2, luck: 1, wisdom: 4 },
+    loreEn: "An open fan painted with cherry blossoms and bound in gold ribs.", loreKr: "벚꽃이 그려지고 금빛 살대로 엮은 펼침 부채.",
+    tooltipEn: "Hand fan. A scholar's favourite — boosts wisdom.", tooltipKr: "접부채. 매력과 행운, 지혜가 오른다.",
+    icon: "assets/items/fan_256.webp"
+  },
+  {
+    id: "lucky_pouch", nameEn: "Lucky Pouch", nameKr: "복주머니", slot: "charm", rarity: "Rare",
+    stats: { hp: 5, atk: 0, def: 0, spd: 0, charm: 0, luck: 5, wisdom: 0 },
+    loreEn: "A red silk pouch with a gold coin medallion — fortune likes to be carried close.", loreKr: "금빛 동전 문양의 붉은 비단 주머니 — 복은 가까이 지닐 때 좋아한다.",
+    tooltipEn: "Fortune pouch. The simplest way to raise luck.", tooltipKr: "복주머니. 체력과 행운을 올려준다.",
+    icon: "assets/items/lucky_pouch_256.webp"
+  },
+  {
+    id: "bojagi", nameEn: "Bojagi Cloth", nameKr: "보자기", slot: "gadget", rarity: "Common",
+    stats: { hp: 3, atk: 0, def: 1, spd: 0, charm: 0, luck: 2, wisdom: 0 },
+    loreEn: "A patchwork silk wrapping cloth tied with a ribbon — everything fits inside.", loreKr: "리본으로 묶은 조각보 보자기 — 무엇이든 다 들어간다.",
+    tooltipEn: "Wrapping cloth. A small, dependable all-round bonus.", tooltipKr: "보자기. 체력과 방어, 행운이 조금 오른다.",
+    icon: "assets/items/bojagi_256.webp"
+  },
+  {
+    id: "jade_ring", nameEn: "Jade Ring", nameKr: "옥가락지", slot: "ring", rarity: "Epic",
+    stats: { hp: 0, atk: 0, def: 1, spd: 0, charm: 0, luck: 4, wisdom: 5 },
+    loreEn: "A polished jade band resting on crimson satin — cool to the touch, clear in the mind.", loreKr: "크림슨 새틴 위에 놓인 매끈한 옥 반지 — 차갑게 만져지고 마음은 맑아진다.",
+    tooltipEn: "Jade ring. A wisdom- and luck-focused ring.", tooltipKr: "옥가락지. 방어·행운·지혜가 오른다.",
+    icon: "assets/items/jade_ring_256.webp"
+  },
+  {
+    id: "hanbok_bag", nameEn: "Hanbok Shoulder Bag", nameKr: "한복 숄더백", slot: "bag", rarity: "Rare",
+    stats: { hp: 0, atk: 0, def: 0, spd: 2, charm: 2, luck: 3, wisdom: 0 },
+    loreEn: "A midnight-navy silk bag with gold peony embroidery and a tiny norigae charm.", loreKr: "금박 모란 자수와 작은 노리개 참이 달린 미드나잇 네이비 비단 가방.",
+    tooltipEn: "Modern-fusion bag. Handy, stylish and slightly lucky.", tooltipKr: "한복 숄더백. 이동속도와 매력, 행운이 오른다.",
+    icon: "assets/items/hanbok_bag_256.webp"
+  },
+  {
+    id: "tassel_earrings", nameEn: "Tassel Earrings", nameKr: "술 귀걸이", slot: "earring", rarity: "Common",
+    stats: { hp: 0, atk: 0, def: 0, spd: 1, charm: 4, luck: 0, wisdom: 0 },
+    loreEn: "Gold hooks, jade beads and crimson tassels that dance when you move.", loreKr: "금 고리에 옥 구슬, 크림슨 술 — 움직일 때마다 춤춘다.",
+    tooltipEn: "Tassel earrings. A neat charm boost.", tooltipKr: "술 귀걸이. 이동속도와 매력이 조금 오른다.",
+    icon: "assets/items/tassel_earrings_256.webp"
+  },
+  {
+    id: "orchid_hair_ornament", nameEn: "Orchid Hair Ornament", nameKr: "난초 머리장식", slot: "hairpin", rarity: "Epic",
+    stats: { hp: 0, atk: 0, def: 0, spd: 0, charm: 4, luck: 2, wisdom: 5 },
+    loreEn: "A blue silk orchid pinned with pearls — rare as a bloom in winter.", loreKr: "진주로 고정한 푸른 비단 난초 — 겨울에 핀 꽃처럼 드물다.",
+    tooltipEn: "Orchid hair ornament. High wisdom and charm for scholars.", tooltipKr: "난초 머리장식. 매력·행운·지혜가 오른다.",
+    icon: "assets/items/orchid_hair_ornament_256.webp"
+  }
+];
 
 /* ── 계산 로직 ────────────────────────────────────────────── */
 RA.round1 = function (v) { return Math.round(v * 10) / 10; };
