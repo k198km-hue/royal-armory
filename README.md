@@ -38,9 +38,18 @@ Neutral / Enchanting (Heartthrob) Smile / Fierce).
   | Prince Jae-hyun | **Crimson Dragon Robe** (new) · Classic Dragon Durumagi (Vol. 1) |
   | Scholar Min-jun | **Midnight Scholar Dopo** (new) · Classic Ivory Scholar (Vol. 1) |
   Each outfit swaps with a light-sweep + petal/spark burst and the stage pill announces the outfit name.
-- **Buy Pack — $7.99** button right inside the outfit panel, again below Stats, a header CTA, and a
-  sticky mobile buy bar → `https://ivystudio.itch.io/modern-hanbok-royal-fusion-vol-1`
-  (swords tab links to `https://ivystudio.itch.io/joseon-royal-armory-swords-norigae-vol-1`).
+- **Royal Items** tray under the stage — the six icon boxes from the Vol. 1 cover
+  (**Dang-ui Jacket · Norigae Pendant · Gat Hat · Hwagwan Crown · Hanbok Shoulder Bag · Kkotsin Shoes**)
+  plus "Show all 24 icons" for the whole inventory set. Tap an item → the icon spins in 3D,
+  an item burst + light sweep plays, the selected model **wears it** (worn chips on the stage, aura colour
+  follows the item's rarity) and the **Stats panel adds the item bonus live** (`+N` chip per stat).
+  Up to 6 items per character, tap again (or the equipped chip) to take it off, per-character loadout is
+  saved in localStorage. Item detail panel shows rarity · slot · lore · tooltip · stat chips.
+  Icons: `assets/items/{id}_256.webp` (24 items, from the pack's framed 256 icons); data: `RA.ITEMS` in `js/data.js`.
+- **Buy on Gumroad — $7.99** (one-click `?wanted=true`) inside the outfit panel and the item panel, a header
+  CTA, and a sticky mobile buy bar → `https://krypton756.gumroad.com/l/modern-hanbok-royal-fusion-vol-1`,
+  with an **itch.io — $7.99** link beside each. (Swords tab still links to
+  `https://ivystudio.itch.io/joseon-royal-armory-swords-norigae-vol-1`.)
 
 ## Long-skirt outfit art (new)
 - Generated with the user's `@foxandbear_kr` (FOXandBEAR) motif: floor-length flowing chima,
@@ -56,6 +65,12 @@ Neutral / Enchanting (Heartthrob) Smile / Fierce).
 - Every PNG carries PNG tEXt metadata (`Author`, `Copyright`, `Ownership-Hash`) and an invisible
   LSB signature (`KNJRA1` + SHA-256 of pixel content, transparent pixels first).
 - `SHA256_MANIFEST.json` — SHA-256 of every showcase file, per-PNG content hash and signature flag.
+
+## QA
+`LD_LIBRARY_PATH=/workspace/work/_ssakssak_build/syslibs/root/usr/lib/x86_64-linux-gnu python3 tools/qa_playwright.py`
+— 649 checks (desktop 1440×900 + mobile 390×844, EN/KO, swords, norigae, slash, characters, outfits,
+24 item slots, buy links, console/404, overflow). Set `RA_BASE=https://k198km-hue.github.io/royal-armory/`
+to run the same suite against the live site (`stage/qa_report.json`, `stage/qa_report_live.json`).
 
 ## Structure
 ```
